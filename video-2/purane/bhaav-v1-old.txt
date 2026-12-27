@@ -1,0 +1,120 @@
+# Har line ka bhaav, script ke kram mein. V vachak D dadi G guddu M asli meenu T thandi meenu A maa B babuji H bada guddu C chaukidar
+== 1
+V | hushed, close, slow, cold night
+V | counting under the breath, pause after each number
+V | quieter, uneasy, a beat before the number
+D | low, serious warning, old woman, slight shiver
+V | very low, heavy, slow
+== 2
+V | warm, nostalgic, relaxed
+V | warm, smiling
+V | playful, fond
+G | excited, playful, puffing breath
+M | teasing, laughing, proud
+D | loving scolding, hidden smile
+G | curious, innocent
+D | warm, wise, gentle
+V | quieter, something changes
+D | low, serious, slow
+M | curious, still smiling
+D | hushed, matter-of-fact, chilling
+G | small voice, a little worried
+D | very quiet, short pause before the last word
+V | light at first, then suddenly flat
+== 3
+V | calm, slightly tense
+A | busy, caring, shivering a little
+M | cheerful, teasing, calling over the shoulder
+V | slower and slower, uneasy
+V | plain, casual, nothing special
+G | friendly, inviting, impatient
+V | soft, ordinary
+== 4
+V | sudden tension, hushed
+V | puzzled, uneasy
+A | relieved but confused, shivering
+V | quiet, watchful
+A | worried, caring
+B | hoarse, exhausted, frozen, slow
+V | low, suspicious
+== 5
+V | light, bored child memory
+V | counting softly, pause after each number
+V | slow, careful
+V | very slow, holding the breath
+V | whispered, cold
+V | low, frightened
+G | small, careful, scared
+B | hoarse, weak, kind
+V | tender, then uneasy
+== 6
+G | frightened whisper, breath audible
+T | calm flat whisper, no breath sound
+T | calm, certain, flat whisper, no breath sound
+V | cold dread
+G | scared whisper
+T | quick, calm, controlled whisper, no breath sound
+G | trembling whisper
+T | calm, precise whisper, no breath sound
+== 7
+G | nervous, lying badly
+V | sad, slow, guilty
+V | short flat sentences, tense
+A | shocked, alarmed
+T | flat, calm, emotionless, no breath sound
+B | shouting through a wooden gate, hoarse, desperate
+A | torn, near tears
+T | calm, firm, emotionless, no breath sound
+B | weak, pleading, shivering, breaking voice
+V | ashamed, broken
+== 8
+V | hushed, close
+V | slow, puzzled
+V | one word, soft surprise
+V | relief turning into horror
+V | guilty, voice nearly breaking
+V | very slow, dawning horror
+T | very close to the ear, soft, sweet, flat, no breath sound at all
+V | barely above a whisper, frozen
+V | whisper, very slow, long pause at the dots
+== 9
+V | quick realisation, hushed
+V | horrified, guilty, slow
+D | calm but tense, soft command
+V | hushed
+D | quiet, steady, no fear
+D | sweet, gentle, testing, chilling
+V | very slow, frozen
+T | childlike, sweet, flat, no breath sound
+A | trembling, terrified
+T | calm, faint smile, no breath sound
+== 10
+G | crying, desperate
+D | strong, urgent, loving, shivering
+V | fast, tense
+T | pleading, crying exactly like a real girl, but no breath sound
+V | torn, painful
+G | shouting through tears, brave
+V | short, final
+V | breathless, awed
+V | very slow, terrified, pause between the short words
+V | soft, long exhale, relief
+== 11
+V | hollow, worried
+A | screaming, desperate, crying
+V | slow, wonder and tenderness
+B | exhausted, moved, near tears
+V | warm, quiet, tender
+V | counting softly, more worried with each number
+M | very weak, freezing, tiny smile, breath audible
+V | crying and smiling, one word
+== 12
+V | calm, older, present day
+V | casual storytelling
+C | friendly old watchman, warm, shivering a little
+V | light, amused
+C | kind, casual, concerned
+V | cold, flat, slow
+H | whisper, terrified, controlled
+C | scared whisper, slow, realising
+V | intimate, slightly playful, slow, direct to the viewer

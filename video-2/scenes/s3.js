@@ -1,0 +1,22 @@
+// Scene 3: teen ki railgaadi. Mela sirf yaad (3 shot), baaki aag ke paas.
+kahani(3,{lead:1,tail:2.2,gaps:{1:1.7,2:.45,3:.5,4:1.1,5:1}},S=>{const A=S.at,E=S.end,l2=A(2)-.45,peeth=E(4)+.15,lakdi=A(5,1)+.55;
+ const aa=T=>2.3-T*.62; // patri par rail
+ const log={dadi:{nazar:[[0,'aag'],[A(4),'guddu'],[E(4)+.6,'babuji'],[A(6),'aag']],ex:[[0,'normal'],[A(4)+.4,'sad']]},maa:{haath:'shawl',nazar:[[0,'guddu'],[A(3),'babuji'],[A(4),'guddu'],[E(4)+.5,'babuji'],[A(6),'guddu']],ex:[[0,'normal'],[A(4)+.4,'sad']]},
+  guddu:{pose:[[0,'baithe'],[peeth,'peeth']],nazar:[[0,'babuji'],[E(3),'neeche'],[A(4)-.1,'babuji']],ex:[[0,'normal'],[A(3)+.3,'sad'],[A(4)-.15,'stern']]},
+  meenu:{nazar:[[0,'aag'],[A(2),'guddu'],[A(3),'babuji'],[A(4),'guddu'],[E(4)+.7,'babuji'],[A(6),'guddu']],ex:[[0,'normal'],[A(4)+.3,'scared']]},
+  babuji:{muffler:'gale',neele:false,nazar:[[0,'aag'],[A(2)+.3,'guddu'],[A(3,0)+.1,'neeche'],[A(4),'guddu'],[E(4)+1.4,'neeche'],[A(5,1)-.2,'aag'],[A(6),'guddu'],[A(6)+2.2,'aag']],ex:[[0,'normal'],[A(3),'sad'],[A(4)+.2,'stone'],[E(4)+.8,'sad']]}};
+ const mela=(z0,z1,x0,x1,y0,y1)=>async(g,t,T,sh)=>{const M=sh.M??=await melaLao(),u=naram(t,-.6,sh.b-sh.a+.6),z=bich(z0,z1,u),x=bich(x0,x1,u),y=bich(y0,y1,u);const par=(l,p)=>{const Z=1+(z-1)*p;g.setTransform(Z,0,0,Z,960-(960+(x-960)*p)*Z,540-(540+(y-540)*p)*Z);g.drawImage(l.b,...l.V)};par(M.peeche,.35);par(M.khilone,.62);par(M.mez,1);g.setTransform(z,0,0,z,960-x*z,540-y*z);melaRail(g,M,aa(T));poora(g);yaad(g,.2)};
+ return {k:{l2,peeth,lakdi},du:{aag:[[0,.98],[A(4),.86,2],[lakdi+.1,1.1,1.2]],hawa:[[E(4)+.6,.8,2]],chingari:[[lakdi+.05,1.3]],pattaNahi:false},log,
+ shots:[
+  [0,{sun:'mela',draw:mela(1.05,1.32,960,960,600,690),kinaraNahi:false}],
+  [A(1,1)-.3,{draw:async(g,t,T,sh)=>{const M=sh.M??=await melaLao();const Z=2.5;g.setTransform(1.5,0,0,1.5,-480,-330);g.drawImage(M.khilone.b,...M.khilone.V);g.setTransform(Z,0,0,Z,960-960*Z-(1.2*24*t),560-930*Z);g.drawImage(M.mez.b,...M.mez.V);poora(g);const x=bich(420,1420,clamp(t/(sh.b-sh.a+.3)));for(const [X,Y] of [[0,0]])railDikhao(g,M.rail,{x,y:640,s:2.15,ghoom:x/46,chaabi:-T*3});yaad(g,.16)}}],
+  [E(1)-.35,{sun:'mela',du:{aag:1,hawa:[],chingari:[]},draw:async(g,t,T,sh)=>{const M=sh.M??=await melaLao();g.setTransform(1.35,0,0,1.35,-336,-120);g.drawImage(M.peeche.b,...M.peeche.V);g.drawImage(M.khilone.b,...M.khilone.V);poora(g);const d=sh.b-sh.a;sh.g??=paatra(S,'guddu',{pose:'khade',jagah:[960,2010,3.7],ex:'smile3'in SIR?'normal':'normal',bhaap:false,nazar:[[0,[-7,3,-1.6,-3,2]],[sh.a+d*.34,[0,4,0,0,3]],[sh.a+d*.68,[7,3,1.6,3,2]]],light:{x:0,y:330,z:300}});g.save();await paatraDikhao(g,T,[sh.g]);poora(g);for(const [x,y] of [[838,492],[1118,492]])sparkle(g,x+Math.sin(T*2)*3,y,26,.5+.4*Math.sin(T*5));yaad(g,.12);g.restore()}}],
+  [l2,{cam:JAO(BICH(['guddu','babuji'],1.5,{sy:520,D:-10}),BICH(['guddu','babuji'],1.62,{sy:520,D:40}))}],
+  [A(3)-.3,{cam:DHEERE(MUKH('babuji',2.3,{sx:1000,sy:540,D:60}),.05)}],
+  [A(4)-.3,{cam:DHEERE(MUKH('guddu',2.5,{sx:940,sy:560}),.06)}],
+  [peeth-.05,{cam:RAH([[0,CAM(1000,680,.85,1.35,{sy:560})],[peeth+.7,MUKH('babuji',2.35,{sx:960,sy:560,D:50}),1.5]])}],
+  [A(5,1)-.25,{cam:JAO(CAM(1130,830,1,1.75,{sx:960,sy:600,D:20}),CAM(1080,840,1,1.9,{sx:960,sy:620,D:40})),upar:async(g,C,T,S,M,L)=>{const u=naram(T,lakdi-.75,lakdi),v=T-lakdi;if(u<=0||v>.35)return;const x=bich(1420,950,u),y=bich(868,952,u)-60*Math.sin(Math.PI*u);L.lk??=await cheez(BL(R(-84,-15,168,30,'#5a3820','rx="13"')+R(-80,-12,160,8,'#a5703c','rx="4"')+E_(84,0,9,15,'#c99660')+E_(84,0,5,9,'#8a5a34')+L_('M-60,6 H40','#3a2212',3),'layer'),[-110,-40,220,80],2.4,[-200,40,380]);lagao(g,C,1);g.globalAlpha=clamp(1-v/.35)*clamp(u*6);g.translate(x,y);g.rotate((-20+u*46)*Math.PI/180);chhaap(g,L.lk,roshni(T));g.globalAlpha=1}}],
+  [A(6)-.35,{cam:JAO(CAM(1465,965,1,4.1,{sx:960,sy:600,D:40}),CAM(1465,962,1,3.8,{sx:960,sy:590,D:40})),upar:async(g,C,T,S,M,L)=>{const c=p=>khaaliChappal(1,p);L.c1??=await cheez(c(true),[-60,-50,120,100],4,[-220,-40,380]);const u=naram(T,A(6)+.35,A(6)+1.6);for(const [x,f] of [[1380,-1],[1530,1]]){lagao(g,C,1);g.save();g.beginPath();g.moveTo(1240,915);g.quadraticCurveTo(1455,988,1670,915);g.lineTo(1670,1130);g.lineTo(1240,1130);g.closePath();g.clip();g.translate(x+(1455-x)*.3*u,996-u*82);g.scale(1.35*f,1.35*(1-.1*u));chhaap(g,L.c1,roshni(T));g.restore();g.globalAlpha=1}}}],
+  [A(6)+1.75,{cam:JAO(CAM(960,640,.8,1.22,{sy:560,D:20}),CAM(930,650,.8,1.05,{sy:565,D:-10}))}]
+ ]}});
+
