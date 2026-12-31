@@ -1,0 +1,9 @@
+// Band mutthi, hatheli wali taraf upar (25 December 2026). Naap reachBig3({palm:true}) jaisa, taaki khulte waqt haath apni jagah rahe. haath.js ke baad load karo.
+function mutthi3(who='g'){const c=SKN[who],h=[c[0],'#CF9159','#EDBA86'],id='hm'+(++uid),D='M-560,-44 C-360,-48 -230,-42 -150,-36 C-108,-38 -74,-56 -34,-64 C6,-70 46,-68 70,-56 L80,50 C56,64 4,66 -40,62 C-60,61 -78,61 -92,58 C-116,52 -128,42 -150,42 C-240,50 -380,64 -560,72Z';
+ const Y=[[-45,34,66],[-17,38,76],[13,39,74],[41,36,64]];
+ return `<linearGradient id="${id}" gradientUnits="userSpaceOnUse" x1="0" y1="-66" x2="0" y2="72"><stop offset="0" stop-color="#F0BE8C"/><stop offset=".5" stop-color="#D99C66"/><stop offset="1" stop-color="${c[0]}"/></linearGradient>`+
+  BL(E(0,62,110,14,'#050308','opacity=".28"'),'b8')+BL(P(D,`url(#${id})`)+CL(D,BL(E(0,0,44,60,c[0],'opacity=".75"')+E(-150,0,30,42,c[0],'opacity=".22"'),'b8')+[[-132,-30],[-122,-27]].map(([x,y],i)=>L(`M${x},${y} q7,${28-i*4} 1,${56-i*8}`,c[0],2,`opacity="${.34-i*.12}"`)).join('')),'lock')+
+  Y.map(([y,w,l],i)=>{const d=`M74,${y-w/2} C104,${y-w/2-1} 110,${y+w/2+1} 74,${y+w/2} L${74-l},${y+w*.44} C${58-l},${y+w*.4} ${58-l},${y-w*.4} ${74-l},${y-w*.44}Z`;
+   return BL(P(d,mixc(h[1],h[0],i*.06))+CL(d,BL(P(`M${50-l},${y+w*.2} H110 V${y+w*.6} H${50-l}Z`,h[0],'opacity=".6"')+E(56,y-w*.2,34,w*.16,h[2],'opacity=".9"')+E(96,y,9,w*.4,h[0],'opacity=".4"'),'b4')+L(`M44,${y-w*.36} q-7,${w*.36} 0,${w*.72}`,h[0],2.2,'opacity=".5"'))+
+    P(`M${64-l},${y-w*.26} C${70-l},${y-w*.34} ${84-l},${y-w*.3} ${86-l},${y} C${84-l},${y+w*.3} ${70-l},${y+w*.34} ${64-l},${y+w*.26} C${60-l},${y+w*.1} ${60-l},${y-w*.1} ${64-l},${y-w*.26}Z`,mixc(h[2],'#F3C6A4',.55),`stroke="${h[0]}" stroke-width="1.4" stroke-opacity=".5"`),'lock')}).join('')+
+  HaathN.ungli([-84,34],8,[58,46,34],[-34,-30],48,31,h,{nail:-1})+CL(D,BL(P('M-128,20 C-108,2 -78,4 -64,22 C-56,40 -64,66 -88,74 C-120,70 -130,56 -128,20Z',mixc('#D99C66',c[0],.26)),'b8'))}

@@ -20,7 +20,9 @@ const camRah=(K,u)=>{if(!Array.isArray(K))return K;if(K.length===1)return K[0][1
 const lagao=(g,C,p)=>{const [s,x,y]=nap(C,p);g.setTransform(s,0,0,s,x,y);return s},poora=g=>g.setTransform(1,0,0,1,0,0);
 const chitra=async(inner,V=[0,0,1920,1080],k=1,p=1)=>{const l=await bake(inner,V,k);return {b:l.b,V,p,k}};
 const rakh=(g,C,l,{o=1,m='source-over',x=0,y=0,p=l.p}={})=>{if(o<=.002)return;lagao(g,C,p);g.globalAlpha=o;g.globalCompositeOperation=m;g.drawImage(l.b,l.V[0]+x,l.V[1]+y,l.V[2],l.V[3]);g.globalAlpha=1;g.globalCompositeOperation='source-over'};
-const kohraKat=(l,stops)=>{const c=new OffscreenCanvas(l.b.width,l.b.height),h=c.getContext('2d');h.drawImage(l.b,0,0);const G=h.createLinearGradient(0,0,c.width,0);stops.forEach(([a,o])=>G.addColorStop(a,`rgba(0,0,0,${o})`));h.globalCompositeOperation='destination-in';h.fillStyle=G;h.fillRect(0,0,c.width,c.height);return {...l,b:c.transferToImageBitmap()}};
+// kohra jo behta rahe par kinara kabhi na dikhe: do pratiyan baari baari. dx = ab tak kitna beh chuka (duniya ke naap mein)
+const rakhBaha=(g,C,l,dx,{o=1,m,a=130}={})=>{const f=(((dx/(2*a))%1)+1)%1;for(const h of [0,.5]){const u=(f+h)%1,k=Math.sin(u*Math.PI)**2;if(k>.004)rakh(g,C,l,{o:Math.min(1,o)*k**.8,m,x:a*(2*u-1)})}};
+const kohraKat=(l,stops,khada)=>{const c=new OffscreenCanvas(l.b.width,l.b.height),h=c.getContext('2d');h.drawImage(l.b,0,0);const G=h.createLinearGradient(0,0,c.width,0);stops.forEach(([a,o])=>G.addColorStop(a,`rgba(0,0,0,${o})`));h.globalCompositeOperation='destination-in';h.fillStyle=G;h.fillRect(0,0,c.width,c.height);if(khada){const K=h.createLinearGradient(0,0,0,c.height);khada.forEach(([a,o])=>K.addColorStop(a,`rgba(0,0,0,${o})`));h.fillStyle=K;h.fillRect(0,0,c.width,c.height)}return {...l,b:c.transferToImageBitmap()}};
 const rang=(b,col)=>{const c=new OffscreenCanvas(b.width,b.height),h=c.getContext('2d');h.drawImage(b,0,0);h.globalCompositeOperation='source-in';h.fillStyle=col;h.fillRect(0,0,c.width,c.height);return c.transferToImageBitmap()};
 const thanda=(b,col)=>{const c=new OffscreenCanvas(b.width,b.height),h=c.getContext('2d');h.drawImage(b,0,0);h.globalCompositeOperation='multiply';h.fillStyle=col;h.fillRect(0,0,c.width,c.height);h.globalCompositeOperation='destination-in';h.drawImage(b,0,0);return c.transferToImageBitmap()};
 
@@ -77,8 +79,8 @@ function taiyarKaun(naam,o,T,S){const N=NAAP[naam.replace(/\d$/,'')]||NAAP.guddu
  const J=o.jagah;a.pose=typeof o.pose==='function'?o.pose:t=>st(o.pose||'baithe',t);
  const zam=t=>{const P=POSE[a.kaun][a.pose(t)];return P.zameen??BAITH[a.kaun]};
  const bada=y=>{const p=GEH(y);return p<.71?bich(.36,.8,(p-.38)/.33):bich(.8,.98,(p-.71)/.29)};
- a.zam=zam;a.kahan=t=>{let x,gy,s,ch=0;if(typeof J==='function')[x,gy,s]=J(t);else if(typeof J[0]==='number')[x,gy,s]=J;else{const i=abhi(J,t),A=J[i],B=J[i+1];[,x,gy,s]=A;if(B&&B[4]!=='kood'){const d=B[4]??Math.min(B[0]-A[0],3),t0=B[0]-d,u=clamp((t-t0)/d);if(u>0){const e=u<.12?u*u/.24:u>.88?1-(1-u)*(1-u)/.24:u;const k=(e-.0)/1;x=bich(A[1],B[1],k);gy=bich(A[2],B[2],k);s=A[3]!=null&&B[3]!=null?bich(A[3],B[3],k):undefined;ch=ubhar(u,0,.08,.92,1)}}}
-  s??=bada(gy)*(o.kad||1);return {x,gy,s,y:gy-zam(t)*s,ch,p:o.p??GEH(gy)}};
+ a.badaNaap=y=>bada(y)*(o.kad||1);chaalJodo(a,o);const zamE=t=>zam(t)-badlav(a,t).D;a.zam=zam;a.kahan=t=>{let x,gy,s,ch=0;if(typeof J==='function')[x,gy,s]=J(t);else if(typeof J[0]==='number')[x,gy,s]=J;else{const i=abhi(J,t),A=J[i],B=J[i+1];[,x,gy,s]=A;if(B&&B[4]!=='kood'){const d=B[4]??Math.min(B[0]-A[0],3),t0=B[0]-d,u=clamp((t-t0)/d);if(u>0){const e=u<.12?u*u/.24:u>.88?1-(1-u)*(1-u)/.24:u;const k=(e-.0)/1;x=bich(A[1],B[1],k);gy=bich(A[2],B[2],k);s=A[3]!=null&&B[3]!=null?bich(A[3],B[3],k):undefined;ch=ubhar(u,0,.08,.92,1)}}}
+  s??=bada(gy)*(o.kad||1);return {x,gy,s,y:gy-zamE(t)*s,ch,p:o.p??GEH(gy)}};
  const nz=o.nazar||'aag';a.nz=Array.isArray(nz)&&Array.isArray(nz[0])?nz:[[0,nz]];
  const ex=o.ex||'normal';a.ex=Array.isArray(ex)?ex:[[0,ex]];
  // palak: apne aap, aur chehra badalte ya nazar ghumate waqt
@@ -95,25 +97,36 @@ async function insaan(g,C,a,t,log,aag,M){const q=a.kahan(t),P=POSE[a.kaun][a.pos
  const fog=a.o.fog??clamp((.66-q.p)/.33)*.62,door=clamp((q.p-.33)/.3)*.75+.25,R=clamp(kf(a.o.roshni,t,1)*roshni(t)*(a.o.light?1:door)),alpha=kf(a.o.dikhe,t,1);if(alpha<=.003)return;
  const key=x=>[a.kaun,x,pn,ok,ks,li].join('|'),dh=P.V||[-300,-40,600,(P.zameen??BAITH[a.kaun])+90],H=HC[a.kaun+pn+ok]??=P.fn(o);
  const T1=x=>tukda(key(x),()=>H[x],dh,ks,Li,x==='haath');
- const ph=(t/(a.o.saansPer||2.75)+a.N.saans)*6.2832,sn=Math.sin(ph),br=1+.007*sn,chalB=q.ch*Math.abs(Math.sin(t*5.6))*7,chalR=q.ch*Math.sin(t*5.6)*1.6;
+ const ph=(t/(a.o.saansPer||2.75)+a.N.saans)*6.2832,sn=Math.sin(ph),br=1+.007*sn,BD=badlav(a,t),W=KHADE(pn)&&CHAAL[a.kaun]?chaalAbhi(a,t):null,rig=KHADE(pn)&&CHAAL[a.kaun]&&(!!a.chaal||BD.D>0||!!a.o.dhalaan||!!a.o.neeche),khisak=BAITHE(pn)&&a.chaal?chaalAbhi(a,t):null,
+  chalB=W?W.ch*(5+3*W.L)*(1-Math.abs(Math.sin(W.ph))):khisak?0:q.ch*Math.abs(Math.sin(t*5.6))*7,chalR=W?W.ch*Math.sin(W.ph)*(1.5+.6*W.L)+W.ch*W.L*Math.sign(W.Ax)*1.6:khisak?0:q.ch*Math.sin(t*5.6)*1.6;
  let zi=abhi(a.nz,t);const nn=a.nz.map(([k,w])=>[k,...nazarNaap(a,w,t,log,aag)]),z=nn[zi],w=zi&&t-z[0]<.07?nn[zi-1].map((v,j)=>(v+z[j])/2):z;
  let ang=mod(nn,t,3)+.55*Math.sin(t*1.1+a.N.saans*9)+.3*Math.sin(t*2.3+a.N.saans*5),hx=mod(nn,t,4)+.8*Math.sin(t*.9+a.N.saans*7),hy=mod(nn,t,5)-2.2*sn;
  if(a.o.jhuk){const j=st(a.o.jhuk,t)||[0,0,0],i=Array.isArray(a.o.jhuk[0])?abhi(a.o.jhuk,t):0,pj=i?a.o.jhuk[i-1][1]:j,k=i?naram(t,a.o.jhuk[i][0],a.o.jhuk[i][0]+.7):1;ang+=bich(pj[0],j[0],k);hx+=bich(pj[1],j[1],k);hy+=bich(pj[2],j[2],k)}
  if(a.o.sthir){const k=1-kf(a.o.sthir,t,0);ang*=k;hx*=k;hy*=k}
  lagao(g,C,q.p);g.globalAlpha=alpha;g.save();
- const jl=(a.o.kaanpe?kf(a.o.kaanpe,t,0)*1.6*Math.sin(t*47):0);g.translate(q.x+jl,q.gy-chalB*q.s);g.rotate(chalR*Math.PI/180);const ul=typeof a.o.ulta==='function'?a.o.ulta(t):a.o.ulta;if(ul)g.scale(-1,1);g.scale(q.s,q.s*br);g.translate(0,-a.zam(t));
+ const jl=(a.o.kaanpe?kf(a.o.kaanpe,t,0)*1.6*Math.sin(t*47):0);g.translate(q.x+jl,q.gy-(W?0:chalB)*q.s);if(khisak){const h=Math.abs(Math.sin(khisak.ph));g.translate(0,-9*h*khisak.ch*q.s);g.rotate(Math.sign(khisak.Ax)*4*h*khisak.ch*Math.PI/180)}if(!W)g.rotate(chalR*Math.PI/180);const ul=typeof a.o.ulta==='function'?a.o.ulta(t):a.o.ulta;if(ul)g.scale(-1,1);g.scale(q.s*BD.mx,q.s*(rig?1:br)*BD.ky);
+ let rd=null,kd=null;if(rig){const K=CHAAL[a.kaun];rd=rigDhad(a,pn,o,ok);g.save();g.translate(0,-a.zam(t));await pairBanao(g,a,pn,o,W,BD.D,chalB,ks,Li,li,R,fog);g.restore();
+  const nb=typeof K.neeche==='function'?K.neeche(pn):K.neeche,zz=a.zam(t),jg=zz-9-(K.kamar+BD.D),ky=Math.min(1,jg/(nb-K.kamar)),sh=W?W.ch*(-.05*Math.sin(W.ph)*(1-W.L)-.07*Math.sign(W.Ax)*W.L-.03*W.L*Math.sin(W.ph*2)):0;kd=[K.kamar,ky,1+(1-ky)*.28,sh];
+  g.translate(0,-zz+BD.D-chalB);const dhl=kf(a.o.dhalaan,t,0)+(W?chalR:0);if(dhl){g.translate(0,K.hy);g.rotate(dhl*Math.PI/180);g.translate(0,-K.hy)}g.translate(0,zz);g.scale(1,br);g.translate(0,-zz)}
+ else g.translate(0,-a.zam(t));
  if(P.bori)chhaap(g,await tukda(key('bori'),()=>bori(0,a.zam(t)-6,P.bori),dh,ks,Li),R,fog);
- const [gx,gy]=P.gale||a.N.gale,sirPar=async z=>{g.save();g.translate(gx+hx,gy+hy);g.rotate(ang*Math.PI/180);if(P.sirS)g.scale(P.sirS,P.sirS);g.translate(-gx,-gy);chhaap(g,z,R,fog);g.restore()};
- if(H.peeche)await sirPar(await T1('peeche'));if(H.dhad)chhaap(g,await T1('dhad'),R,fog);
+ const [gx,gy]=P.gale||a.N.gale,sirPar=async z=>{g.save();g.translate(gx+hx,gy+hy+BD.aage);g.rotate(ang*Math.PI/180);if(P.sirS)g.scale(P.sirS,P.sirS);g.translate(-gx,-gy);chhaap(g,z,R,fog);g.restore()};
+ if(H.peeche)await sirPar(await T1('peeche'));if(rig){const am=W?(5+11*W.L)*W.ch:0,bz=async(i)=>{const b=rd.baah[i],an=(W&&W.L<.5?(i?-1:1)*(1+Math.sin(W.ph+(i?0:Math.PI)))*am*.35:0)+(W&&W.L>=.5?Math.sin(W.ph+(i?0:Math.PI))*-am*Math.sign(W.Ax):0);g.save();g.translate(b.x,b.y);g.rotate(an*Math.PI/180);if(W)g.scale(1,1+W.ch*.05*(1-W.L)*Math.sin(W.ph+(i?0:Math.PI)));g.translate(-b.x,-b.y);chhaap(g,await tukda(key('baah'+i),b.s,dh,ks,Li),R,fog);g.restore()};
+   if(rd.baah){await bz(0);await bz(1)}dhadKata(g,await tukda(key('dhadR'),()=>rd.dhad,dh,ks,Li),R,fog,...kd);if(rd.laltein)await jhooloHaath(g,await tukda(key('lal'),()=>rd.laltein,dh,ks,Li),R,fog,t,W)}
+ else{if(H.dhad)chhaap(g,await T1('dhad'),R,fog);if(H.laltein)await jhooloHaath(g,await tukda(key('lal'),()=>H.laltein,dh,ks,Li),R,fog,t,W)}
  if(P.sir!==false){const pk=a.palak.find(b=>t>=b&&t<b+.25),u=pk==null?-1:(t-pk)*FPS,band=a.o.aankhBand&&a.o.aankhBand.some(([p,q])=>t>=p&&t<q);const kh=band?0:u<0?1:u<1?.5:u<3.9?0:.5,ex=a.ex[abhi(a.ex,t)][1],muh=muhAbhi(a,t);
   const dx=kh?Math.round(w[1]/1.5)*1.5:0,dy=kh?Math.round(w[2]):0;
   await sirPar(await tukda([a.kaun,'sir',o.muffler,dx,dy,kh,ex,muh,ks,li].join('|'),()=>aankh({dx,dy,khuli:kh},()=>SIR[a.kaun](ex,muh,o)),SV,ks,Li))}
  if(a.o.aansu&&P.sir!==false){const k=kf(a.o.aansu,t,0);if(k>.02){g.save();const o0=g.globalAlpha;g.globalAlpha=o0*k;await sirPar(await tukda([a.kaun,'aansu',ks].join('|'),()=>aankhAansu(a.kaun),SV,ks,{x:0,y:0,z:900,garam:1}));g.globalAlpha=o0;g.restore()}}
  if(H.sirP)await sirPar(await T1('sirP'));
  if(H.aage)chhaap(g,await T1('aage'),R,fog);
- if(H.haath){const hh=1.6*Math.sin(t*1.7+a.N.saans*8);g.save();g.translate(hh*.5,hh);chhaap(g,await T1('haath'),R,fog);g.restore()}
+ if(a.o.haathChalao&&a.o.haathChalao.kab(t))await a.o.haathChalao.chalao(g,t,R,ks,Li);
+ else if(H.haath){const hh=1.6*Math.sin(t*1.7+a.N.saans*8);g.save();g.translate(hh*.5,hh);
+  // aag taapte haath: kabhi kabhi dono paas aakar halke se ragadte hain
+  const rg=BAITHE(pn)&&(o.haath==null||o.haath==='taap')?((t+a.N.saans*13+a.naam.length*2.3)%12.5)/1.9:2;if(rg<1){const k=Math.sin(rg*Math.PI),z=await T1('haath'),V=z.V;for(const d of [-1,1]){g.save();g.beginPath();g.rect(d<0?V[0]:3,V[1],d<0?3-V[0]:V[2],V[3]);g.clip();g.translate(-d*13*k,d*4.5*k*Math.sin(t*13)-3*k);chhaap(g,z,R,fog);g.restore()}}
+  else chhaap(g,await T1('haath'),R,fog);g.restore()}
  g.restore();g.globalAlpha=1;
- const r=ang*Math.PI/180,mu=a.o.mu||a.N.mu,rx=(mu[0]-gx),ry=(mu[1]-gy),f=ul?-1:1;M[a.naam]={x:q.x+f*q.s*(gx+hx+rx*Math.cos(r)-ry*Math.sin(r)),y:q.y+q.s*(gy+hy+rx*Math.sin(r)+ry*Math.cos(r)),s:q.s,p:q.p,alpha,sir:[q.x+f*q.s*(gx+hx),q.y+q.s*(gy+hy),ang*f]}}
+ const r=ang*Math.PI/180,mu=a.o.mu||a.N.mu,rx=(mu[0]-gx),ry=(mu[1]-gy),f=ul?-1:1;M[a.naam]={bx:q.x,by:q.y,bs:q.s,bob:W?chalB:0,x:q.x+f*q.s*(gx+hx+rx*Math.cos(r)-ry*Math.sin(r)),y:q.y+q.s*(gy+hy+BD.aage-(W?chalB:0)+rx*Math.sin(r)+ry*Math.cos(r)),s:q.s,p:q.p,alpha,sir:[q.x+f*q.s*(gx+hx),q.y+q.s*(gy+hy),ang*f]}}
 // zameen par parchhai
 let PARCH=null;async function chhaya(g,C,a,t,aag){const q=a.kahan(t);if(a.o.chhaya===false||q.p<.6)return;PARCH??=await chitra(BL('<rect x="-118" y="-268" width="236" height="296" fill="none"/>'+E(0,-62,66,84,'#0b1018')+P('M-40,-110 H40 L34,-160 H-34Z','#0b1018')+E(0,-190,46,50,'#0b1018'),'b8'),[-120,-270,240,300],1);
  const R=roshni(t),dx=(q.x-aag.x)*.62,dy=(q.gy-aag.y)*.62-10,f=.3,n=Math.hypot(dx,dy/f)||1,wd=q.s*1.25,l=(1.25+.16*(kaanp(t)-.5)+.5*jhonka(t))/240,hil=5*Math.sin(t*9.1+q.x)+3*Math.sin(t*15.7);
@@ -121,3 +134,6 @@ let PARCH=null;async function chhaya(g,C,a,t,aag){const q=a.kahan(t);if(a.o.chha
 // bhaap
 let BHP=null;const bhaapLao=async()=>BHP??=await Promise.all([1,2,3,5,7].map(j=>chitra(bhaap3(300,330,1.25,-1,1,j),[0,0,460,420],1.3)));
 function bhaapUdao(g,C,a,t,M,zor=1){const m=M[a.naam];if(!m||a.o.bhaap===false)return;for(const [i,b] of a.bhaap.entries()){const u=(t-b)/2.1;if(u<=0||u>=1)continue;const o=(u<.16?u/.16:Math.pow(1-(u-.16)/.84,1.2))*(a.o.bhaapZor||1)*zor*m.alpha,sc=(.42+.85*Math.pow(u,.7))*m.s*1.12,J=jhonka(b+u);lagao(g,C,m.p);g.globalAlpha=clamp(o);g.translate(m.x-bhaapDisha*u*(30+J*90),m.y-u*24);g.scale(sc*bhaapDisha,sc);const l=BHP[(i+(a.naam.length))%BHP.length];g.drawImage(l.b,-300,-330,460,420);g.globalAlpha=1}}
+
+// haath mein latki laltein: kandhe se halka jhoolti hai
+async function jhooloHaath(g,z,R,fog,t,W){const an=(1.1*Math.sin(t*2.1)+(W?W.ch*4.5*Math.sin(W.ph+.6):0));g.save();g.translate(70,150);g.rotate(an*Math.PI/180);g.translate(-70,-150);chhaap(g,z,R,fog);g.restore()}

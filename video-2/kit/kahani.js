@@ -29,8 +29,17 @@ async function kahani(n,opt,build){try{const Q=new URLSearchParams(location.sear
  if(Q.has('cc')){await say('CC'+JSON.stringify({n,end,L:L.map(l=>({w:l.who,t:l.text,ph:l.ph.map(p=>p.map(x=>+x.toFixed(3)))}))}));return say('cc ready','done')}
  if(Q.has('each')){const fr=Q.get('each').split(',').map(Number),a=+(Q.get('from')||1),b=+(Q.get('to')||shots.length);Q.set('sheet',shots.slice(a-1,b).flatMap(s=>fr.map(k=>(s.a+(s.b-s.a)*k).toFixed(2))).join(','));Q.delete('each');history.replaceState(null,'','?'+Q)}
  await BOL.tayyari(n,L.map((l,i)=>({i:i+1,who:l.who,a:l.a})),q.voice);
- start({rate:8e6,defs:DEFS_SAB(),subs:L.map(l=>[l.a,l.b,l.text,l.who==='वाचक'?0:1]),shots,audio:sec=>mixTracks(sec,(len,ac)=>q.tracks?q.tracks(len,ac):AWAAZ(S,q,len)),audioReport:audioSheet})}catch(e){say(e&&e.stack||e,'fail')}}
+ /* sound tasveer se pehle laut aata hai (murga andhere mein) */const PZ=T=>{const [a,k]=pardaZor((q.parda||[]).map(([t,o,h,i,k])=>[t,o,h,Math.min(i,.35),k]),T);return k==='bhaap'?1-.35*a:1-.92*a};
+ start({parda:q.parda&&((g,T)=>pardaDikhao(g,q.parda,T)),pardaChup:q.parda&&PZ,rate:8e6,defs:DEFS_SAB(),subs:L.map(l=>[l.a,l.b,l.text,l.who==='वाचक'?0:1]),shots,audio:sec=>mixTracks(sec,(len,ac)=>q.tracks?q.tracks(len,ac):AWAAZ(S,q,len)),audioReport:audioSheet})}catch(e){say(e&&e.stack||e,'fail')}}
 let DU0={};
+// ---------- parda: samay badalne par ----------
+// scene lautaye parda:[[kab, bandHone, rukne, khulne, 'bhaap'?],..]   'kab' par poora band. Bina kism = kaala (samay aage badha), 'bhaap' = purani yaad.
+// scene ke shuru mein kab=0 aur band=0, ant mein kab=S.total aur khulne=0
+const pardaZor=(P,T)=>P?P.reduce((m,[t,o,h,i,k])=>{const a=T<t?(o?ss(t-o,t,T):0):T<=t+h?1:i?1-ss(t+h,t+h+i,T):1;return a>m[0]?[a,k,T-t]:m},[0]):[0];
+let PARDA=null;
+async function pardaDikhao(g,P,T){const [a,k,d]=pardaZor(P,T);if(a<=0)return;poora(g);if(k!=='bhaap'){g.globalAlpha=a;g.fillStyle='#04070b';g.fillRect(0,0,1920,1080);g.globalAlpha=1;return}
+ PARDA??=[await chitra(kohra(301,{y:-300,h:1700,o:1,c:[.74,.8,.85]}),[-240,-200,2400,1500],.5),await chitra(kohra(302,{y:-200,h:1500,o:1,c:[.86,.9,.93]}),[-240,-200,2400,1500],.5)];
+ g.globalAlpha=Math.pow(a,1.7);g.fillStyle='#a3b1bc';g.fillRect(0,0,1920,1080);g.globalAlpha=a;for(const [i,b] of PARDA.entries()){const z=1.12+.16*(d+1)*(i?1.3:1),w=2400*z,h=1500*z;g.drawImage(b.b,960-w/2+d*(i?-150:-90),540-h/2-d*40,w,h)}g.globalAlpha=1}
 // ---------- shot likhne ke chhote auzaar ----------
 // kisi ke chehre par camera: MUKH('guddu',Z,{sx,sy,D,dz,set}) ; do ya zyada par: BICH(['meenu','babuji'],Z)
 const seatSir=(k,set='aangan')=>{const [x,gy,s]=SET[set].seat[k];return [x,gy-BAITH[k]*s+34*s,GEH(gy)]};
@@ -46,8 +55,8 @@ const aksharDikhao=(g,F,u,a=1)=>{const x=u*(F.length-1),i=Math.floor(x),k=x-i,y=
 // samay se bandha camera: [[kab, camera, kitni der mein pahunche],..]
 const RAH=K=>(u,T)=>{let q=K[0][1];for(let i=1;i<K.length;i++)q=camBich(q,K[i][1],naram(T,K[i][0],K[i][0]+(K[i][2]||1.3)));const z=1+.025*u;return {...q,Z:q.Z*z}};
 // dhundhla peecha: aangan ki ek tasveer, chhoti karke phaila di. log = {kaun:{...}} bhi khade kar sakte ho
-async function dhundhla(C,T,S,{log={},k=9,set='aangan',du={}}={}){const st0=SET[set];await st0.banao();await bhaapLao();const c=new OffscreenCanvas(1920,1080),g=c.getContext('2d',{alpha:false});const p=DU;DU={...DU,...du};BAHA=null;const L={};for(const n in log)L[n]=taiyarKaun(n,{jagah:st0.seat[n],...log[n]},T+3,S);const M={};
- await st0.peeche(g,C,T,async()=>{},S);for(const n in L)await insaan(g,C,L[n],T,L,st0.aag,M);if(st0.aagLagao)st0.aagLagao(g,C,T);if(st0.aage)st0.aage(g,C,T,S);DU=p;BAHA=null;
+async function dhundhla(C,T,S,{log={},k=9,set='aangan',du={},aagNahi=false}={}){const st0=SET[set];await st0.banao();await bhaapLao();const c=new OffscreenCanvas(1920,1080),g=c.getContext('2d',{alpha:false});const p=DU;DU={...DU,...du};BAHA=null;const L={};for(const n in log)L[n]=taiyarKaun(n,{jagah:st0.seat[n],...log[n]},T+3,S);const M={};
+ await st0.peeche(g,C,T,async()=>{},S);for(const n in L)await insaan(g,C,L[n],T,L,st0.aag,M);if(st0.aagLagao&&!aagNahi)st0.aagLagao(g,C,T);if(st0.aage)st0.aage(g,C,T,S);DU=p;BAHA=null;
  let w=1920,h=1080,x=c;for(const f of [2,2,2,...(k>8?[k/8]:[])]){const n=new OffscreenCanvas(Math.round(w/f),Math.round(h/f)),q=n.getContext('2d',{alpha:false});q.imageSmoothingQuality='high';q.drawImage(x,0,0,n.width,n.height);x=n;w=n.width;h=n.height}
  const o=new OffscreenCanvas(w*4,h*4),q=o.getContext('2d',{alpha:false});q.imageSmoothingEnabled=true;q.imageSmoothingQuality='high';q.drawImage(x,0,0,o.width,o.height);return o.transferToImageBitmap()}
 const bichhao=(g,b,t,{z=1.04,x=0,y=0}={})=>{poora(g);const w=1920*z,h=1080*z;g.drawImage(b,(1920-w)/2+x,(1080-h)/2+y,w,h)};

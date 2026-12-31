@@ -1,7 +1,7 @@
 // Scene 7: didi ki baat. Sir jode hue, apni jagah par. Peeche Babuji dhundhle: nazar unhi par jaaye, Meenu ki gayab bhaap par nahi.
 kahani(7,{lead:1.2,tail:2.2,gaps:{1:.8,2:.6,3:.6,4:.8,5:.5,6:.8,7:.4}},S=>{const A=S.at,E=S.end;
  const GJ=[928,866,.82],MJ=[1126,870,.86],jg=[[0,[5,14,2]]],jm=[[0,[-5,-16,2]]];
- const g={jagah:GJ,jhuk:jg,nazar:[[0,'meenu'],[A(3,0)+.4,'babuji'],[A(4),'babuji'],[A(4,2),'neeche'],[A(5)-.1,'meenu'],[A(8)+1.6,'babuji']],ex:'scared',bhaapZor:.8},m={jagah:MJ,jhuk:jm,bhaap:false,ex:[[0,'normal'],[A(3)-.2,'stern'],[A(8)-.1,'normal']],nazar:[[0,'aag'],[A(2)-.1,'guddu'],[A(3)+.1,'babuji'],[A(3,1)+.3,'guddu'],[A(6,1),'babuji'],[A(6,2),'guddu'],[A(8,1),'babuji'],[A(8,2),'guddu']]};
+ const g={jagah:GJ,haath:'neeche',jhuk:jg,nazar:[[0,'meenu'],[A(3,0)+.4,'babuji'],[A(4),'babuji'],[A(4,2),'neeche'],[A(5)-.1,'meenu'],[A(8)+1.6,'babuji']],ex:'scared',bhaapZor:.8},m={jagah:MJ,haath:'shawl',jhuk:jm,bhaap:false,ex:[[0,'normal'],[A(3)-.2,'stern'],[A(8)-.1,'normal']],nazar:[[0,'aag'],[A(2)-.1,'guddu'],[A(3)+.1,'babuji'],[A(3,1)+.3,'guddu'],[A(6,1),'babuji'],[A(6,2),'guddu'],[A(8,1),'babuji'],[A(8,2),'guddu']]};
  const log={dadi:{ex:'stern',nazar:'aag'},maa:{haath:'shawl',nazar:'aag'},guddu:g,meenu:m,babuji:{shawl:true,jhola:true,haath:'jhola',ex:'stone',palak:false,sthir:.7,mu:[-196,14],nazar:[[0,'aag'],[A(4,1),'guddu'],[A(5),'aag']]}};
  // do chehre paas se, peeche Babuji dhundhle. nakli Meenu ki bhaap nahi, isliye dhyan peeche
  const paas=(z0,z1,xg=560,xm=1390)=>async(gg,t,T,sh)=>{const L=sh.L2??={bg:await dhundhla(CAM(1470,700,.98,2.35,{sx:965,sy:380,D:60}),sh.a,S,{k:7,log:{babuji:{...log.babuji}}}),

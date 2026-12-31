@@ -1,0 +1,4 @@
+<!DOCTYPE html>
+<html lang="hi"><head><meta charset="utf-8"><title>भाप: Insta reel ka aakhri hissa (upar ki doosri line nahi)</title></head><body><script>
+fetch('khada.js').then(r=>r.text()).then(s=>{const a=",['जवाब पूरी वीडियो में',KH_SAFED]";if(!s.includes(a))throw Error('line nahi mili');const e=document.createElement('script');e.textContent=s.replace(a,'');document.body.append(e)}).catch(e=>fetch('/fail',{method:'POST',body:String(e)}))
+</script></body></html>

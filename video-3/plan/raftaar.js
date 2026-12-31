@@ -1,0 +1,6 @@
+// node raftaar.js [had]: har shot kitna lamba (andaaza script ki line se). 7 second se lamba shot tabhi theek jab uske andar kuch badle.
+const fs=require('fs'),R={'वाचक':13.6,'गुड्डू':13,'मीनू':12.5,'मुन्नी':9,'दादी':11.5,'माँ':13,'बाबूजी':11,'बड़ा गुड्डू':11},HAD=+process.argv[2]||7.5;
+const sc=fs.readFileSync(__dirname+'/../raakh-script.md','utf8').split('## SCENE ').slice(1).map(t=>{const L=[];for(const m of t.matchAll(/^> \*\*(.+?):\*\* (.+)$|^\*\*\[(\d+) second/gm)){if(m[3]){L.length&&(L.at(-1).c+=+m[3]);continue}const s=m[2],k=(s.match(/\.\.\./g)||[]).length,z=(s.match(/[।?!]/g)||[]).length-1;L.push({w:m[1],s,d:s.replace(/[.।?!,]/g,'').length/(R[m[1]]||12)+k*.55+Math.max(0,z)*.45,c:.55})}return L});
+const pl=fs.readFileSync(__dirname+'/director-plan.md','utf8').split('### Scene ').slice(1);let kul=0,n=0,lamba=[];
+pl.forEach((t,i)=>{for(const m of t.matchAll(/^\| (\d+)\.(\d+) \| ([DBPC]) \| ([\d-]+) \| (.*?) \|/gm)){n++;let d=2.5;if(m[4]!=='-'){const [a,b=a]=m[4].split('-').map(Number);d=sc[i].slice(a-1,b).reduce((s,l)=>s+l.d+l.c,0)}kul+=d;if(d>HAD)lamba.push(`${m[1]}.${m[2]} ${m[3]} ${d.toFixed(1)}s (line ${m[4]}) ${m[5].replace(/\*\*/g,'').slice(0,70)}`)}});
+console.log(n,'shot, kul',kul.toFixed(0),'s, ausat',(kul/n).toFixed(1),'s\n'+HAD+' se lambe:',lamba.length+'\n'+lamba.join('\n'));

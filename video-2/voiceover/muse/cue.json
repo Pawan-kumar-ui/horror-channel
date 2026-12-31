@@ -1,0 +1,142 @@
+{
+ "2": [
+  {
+   "f": "/video-2/voiceover/muse/cues/cue01_scene02_laugh-Guddu.wav",
+   "line": 6,
+   "ant": 1,
+   "dt": -0.1,
+   "zor": 1,
+   "sec": 2.2
+  },
+  {
+   "f": "/video-2/voiceover/muse/cues/cue02_scene02_laugh-Meenu.wav",
+   "line": 6,
+   "ant": 1,
+   "dt": 0.25,
+   "zor": 0.85,
+   "sec": 2.18
+  },
+  {
+   "f": "/video-2/voiceover/muse/cues/cue03_scene02_puff-kids.wav",
+   "line": 4,
+   "ant": 1,
+   "dt": 0.05,
+   "zor": 1,
+   "sec": 3.4
+  }
+ ],
+ "6": [
+  {
+   "f": "/video-2/voiceover/muse/cues/cue04_scene06_breath-Guddu.wav",
+   "line": 3,
+   "ant": 1,
+   "dt": -0.2,
+   "zor": 0.9,
+   "sec": 4.4
+  }
+ ],
+ "7": [
+  {
+   "f": "/video-2/voiceover/muse/cues/cue05_scene07_breath-Guddu.wav",
+   "line": 4,
+   "ant": 1,
+   "dt": 0.05,
+   "zor": 0.8,
+   "sec": 4.4
+  }
+ ],
+ "8": [
+  {
+   "f": "/video-2/voiceover/muse/cues/cue06_scene08_sob-Maa.wav",
+   "line": 7,
+   "ant": 1,
+   "dt": 0.05,
+   "zor": 0.7,
+   "sec": 1.6
+  }
+ ],
+ "9": [
+  {
+   "f": "/video-2/voiceover/muse/cues/cue07_scene09_gasp-Guddu.wav",
+   "line": 2,
+   "ant": 0,
+   "dt": -0.6,
+   "zor": 0.8,
+   "sec": 1.3
+  }
+ ],
+ "10": [
+  {
+   "f": "/video-2/voiceover/muse/cues/cue08_scene10_gasp-Maa.wav",
+   "line": 8,
+   "ant": 0,
+   "dt": -1.3,
+   "zor": 0.7,
+   "sec": 1.3
+  }
+ ],
+ "11": [
+  {
+   "f": "/video-2/voiceover/muse/cues/cue09_scene11_cry-MeenuCold.wav",
+   "line": 4,
+   "ant": 1,
+   "dt": 0,
+   "zor": 0.65,
+   "sec": 3.14
+  },
+  {
+   "f": "/video-2/voiceover/muse/cues/cue10_scene11_cry-Guddu.wav",
+   "line": 6,
+   "ant": 0,
+   "dt": -1.2,
+   "zor": 0.7,
+   "sec": 3.4
+  }
+ ],
+ "12": [
+  {
+   "f": "/video-2/voiceover/muse/cues/cue11_scene12_cry-Maa.wav",
+   "line": 5,
+   "ant": 1,
+   "dt": 0.05,
+   "zor": 0.7,
+   "sec": 3.14
+  },
+  {
+   "f": "/video-2/voiceover/muse/cues/cue12_scene12_shiver-Meenu.wav",
+   "line": 4,
+   "ant": 1,
+   "dt": 0.1,
+   "zor": 1,
+   "sec": 3.4
+  },
+  {
+   "f": "/video-2/voiceover/muse/cues/cue13_scene12_shiver-Babuji.wav",
+   "line": 3,
+   "ant": 1,
+   "dt": 0.1,
+   "zor": 1.2,
+   "sec": 3.4
+  }
+ ],
+ "13": [
+  {
+   "f": "/video-2/voiceover/muse/cues/cue14_scene13_sob-Guddu.wav",
+   "line": 8,
+   "ant": 1,
+   "dt": 0.35,
+   "zor": 0.95,
+   "sec": 1.4
+  }
+ ],
+ "14": [
+  {
+   "f": "/video-2/voiceover/muse/cues/cue15_scene14_breath-BadaGuddu.wav",
+   "line": 10,
+   "ant": 1,
+   "dt": 0.15,
+   "zor": 1,
+   "sec": 2.6
+  }
+ ]
+}

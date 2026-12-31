@@ -1,8 +1,3 @@
+*.key
 Thumbs.db
 desktop.ini
-*.key
-
-# Badi video aur scene GitHub par nahi jaate, video-2/banao.sh inhe dobara bana deta hai
-video-2/full/bhaap.mp4
-video-2/full/scenes-*/
-video-2/kit/out/

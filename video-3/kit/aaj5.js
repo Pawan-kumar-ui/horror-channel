@@ -1,0 +1,43 @@
+// Scene 13 ke liye: palang par baitha bada Guddu, uska raakh wala haath, aaj ki chaukhat (Scene 1 ke pehle frame jaisi), ghadi ki awaaz. raakh5.js ke baad.
+// ================= BADA GUDDU PALANG PAR, godi mein razai =================
+const RAZ26=['#22334a','#40587a','#6f8bad'];
+POSE.bada.palang={zameen:330,bori:0,V:[-320,-40,640,440],fn:()=>{const id='bp'+(++uid),s=bina(['aasteen'],()=>binaSir(badaK({})));
+ return {dhad:`<clipPath id="${id}"><rect x="-300" y="-300" width="600" height="590"/></clipPath><g clip-path="url(#${id})">${s}</g>`+cloth3('M-190,334 C-214,276 -168,232 -96,236 C-40,252 50,252 106,236 C176,232 222,276 206,334 C100,350 -80,350 -190,334Z',RAZ26,[[-104,240,-142,290,-136,338,18],[112,240,148,290,142,338,18],[4,252,14,300,0,342,14]],kp('chkS'),-200,210),
+  aage:[-1,1].map(d=>aasteen([3+d*86,146],[3+d*130,222],[3+d*52,254],56,48,JAK,{pat:'none',cuff:'#0a121a'})).join(''),haath:fistAt([-22,262],-64,1,'g',.74)+fistAt([26,268],62,-1,'g',.74)}}};
+// raakh ki mutthi, jacket ki aasteen
+const mutthiBada=()=>`<g transform="rotate(58)">${mutthi3('g')+lambiAasteen(JAK,'none','#0a121a')}</g>`;
+// ================= AAJ KI CHAUKHAT =================
+// naap wahi jo SET.chaukhat ka (CHK): darwaza beech mein, raakh, nishaan. DU.khula 0|1, DU.raakh, DU.dhoop 0 (bhor) .. 1 (dhoop), DU.raat 0..1
+SET.chaukhat26={aag:{x:960,y:500},disha:1,seat:{},chhaya:false,kinare:null,L:null,
+ async banao(){if(this.L)return;const Q=this.L={},V=[-200,-120,2320,1320],id='c26'+(++uid),X0=960-133*CHK.S,W0=267*CHK.S,Y0=792-600*CHK.S,H0=600*CHK.S;await pairLao();
+  seed3=2601;const wall=R(-200,-120,2320,920,'#c6beb1')+BL([...Array(30)].map(()=>E(rr(-200,2120),rr(-100,760),rr(140,340),rr(50,150),rnd()>.5?'#b4ab9d':'#d8d1c4','opacity=".34"')).join(''),'b40')+[...Array(80)].map(()=>{const x=rr(-200,2100),y=rr(-100,740);return L(`M${x},${y} q${rr(20,60)},${rr(-8,8)} ${rr(40,120)},${rr(-3,3)}`,rnd()>.5?'#948b7e':'#e6e1d6',1.3,'opacity=".2"')}).join('')+BL(R(-200,752,2320,44,'#8a7f72')+R(-200,752,2320,4,'#e0d8cb','opacity=".75"'),'layer');
+  Q.wall=await chitra(`<mask id="${id}"><rect x="-200" y="-120" width="2320" height="1320" fill="#fff"/><rect x="${X0}" y="${Y0}" width="${W0}" height="${H0+4}" fill="#000"/></mask><g mask="url(#${id})">${wall}</g>`,V,1);
+  const g0=[-1500,-1160,-840,-540,-260,0,260,540,840,1160,1500];
+  Q.farsh=await chitra(R(-200,792,2320,410,'#a7a29a')+BL([...Array(26)].map(()=>E(rr(-200,2100),rr(810,1190),rr(90,240),rr(10,26),rnd()>.5?'#96918a':'#bdb8af','opacity=".35"')).join(''),'b16')+g0.map(x=>L(`M${960+x*.8},792 L${960+x*1.55},1200`,'#6d6862',3,'opacity=".6"')+L(`M${963+x*.8},792 L${963.5+x*1.55},1200`,'#d5d0c6',1.4,'opacity=".6"')).join('')+[842,912,1010,1140].map(y=>L(`M-200,${y} H2120`,'#6d6862',3,'opacity=".6"')+L(`M-200,${y+3} H2120`,'#d5d0c6',1.4,'opacity=".6"')).join('')+BL(R(-200,786,2320,24,'#0a0608','opacity=".5"'),'b8'),V,1);
+  // khule darwaze ke paar: seedhiyon wali galiyara, khidki se dhoop
+  seed3=2602;Q.bahar=await chitra(lg(id+'b',[[0,'#e6cfa4'],[.55,'#f6e6c4'],[1,'#e9d9b8']])+R(X0-40,Y0-20,W0+80,H0+40,`url(#${id}b)`)+BL(R(X0-40,612,W0+80,210,'#cdb996'),'b4')+BL(R(850,210,150,270,'#fff8e2')+R(842,202,166,8,'#8f7d5f')+R(842,476,166,10,'#8f7d5f')+[850,898,948,996].map(x=>R(x-4,206,8,276,'#a28e6c')).join('')+R(846,336,160,7,'#a28e6c'),'b2')+BL(E(924,340,150,190,'#fff6d6','opacity=".55"'),'b40')+BL([...Array(8)].map((_,i)=>R(1000+i*17,470,5,180,'#7d6b50')).join('')+P('M990,470 L1130,452 V466 L990,484Z','#6b5a42'),'b2')+BL(P('M850,640 L1010,640 L1150,800 H930Z','#fff3cd','opacity=".8"'),'b8'),[X0-10,Y0-10,W0+20,H0+20],1.4);
+  // chaukhat ka frame, khula palla (hamari taraf, baayin), band darwaza
+  const frame=BL([[X0-34,Y0-34,W0+68,36],[X0-34,Y0-34,36,H0+36],[X0+W0-2,Y0-34,36,H0+36]].map(a=>R(...a,'#e4ded2')).join('')+R(X0-34,Y0-34,8,H0+36,'#fbf8f0','opacity=".8"')+R(X0+W0+24,Y0-34,10,H0+36,'#a79f91','opacity=".8"'),'layer')+BL(R(X0-6,784,W0+12,14,'#8d8272')+R(X0-6,784,W0+12,3,'#e6decd','opacity=".8"'),'b0');
+  const seedhi2=(n,x0,x1)=>[...Array(n)].map(()=>{const u=rnd(),x=x0+(x1-x0)*u,y=rr(120,700),h=rr(40,160);return L(`M${x},${y} v${h}`,rnd()>.5?'#4a3222':'#9a7452',1.5,'opacity=".35"')}).join('');
+  Q.khula=await chitra(frame+BL(P(`M${X0+2},${Y0+4} L${X0-104},${Y0-46} V862 L${X0+2},793Z`,'#7a5a42')+P(`M${X0-14},${Y0+46} L${X0-88},${Y0+18} V424 L${X0-14},414Z`,'#6a4c37')+P(`M${X0-14},462 L${X0-88},480 V800 L${X0-14},752Z`,'#6a4c37')+L(`M${X0-104},${Y0-46} V862`,'#a9835f',6)+seedhi2(20,X0-98,X0-4),'layer')+BL(R(X0-96,446,16,56,'#c9ced2','rx="7"')+L(`M${X0-88},462 H${X0-58}`,'#e6eaee',9),'lock'),[X0-130,Y0-70,W0+200,H0+160],1.4);
+  Q.band=await chitra(frame+BL(R(X0,Y0,W0,H0,'#7a5a42')+[[26,30,W0-52,280],[26,350,W0-52,310]].map(([x,y,w,h])=>R(X0+x,Y0+y,w,h,'#6a4c37')+L(`M${X0+x},${Y0+y+h} v${-h} h${w}`,'#3e2a1d',4,'opacity=".7"')+L(`M${X0+x+w},${Y0+y} v${h} h${-w}`,'#a88466',3,'opacity=".6"')).join('')+seedhi2(46,X0+4,X0+W0-4),'layer')+BL(R(X0+W0-40,430,22,74,'#c9ced2','rx="8"')+L(`M${X0+W0-28},458 h-40`,'#c9ced2',10)+R(X0+W0-52,360,44,17,'#aab0b6','rx="4"'),'lock')+BL(R(X0,784,W0,7,'#ffe3b0','opacity=".85"'),'b2'),[X0-130,Y0-70,W0+200,H0+160],1.4);
+  Q.khatka=await chitra(BL(R(0,0,66,92,'#efece4','rx="7"')+[0,1].map(i=>R(12,12+i*36,42,28,'#dcd8ce','rx="4"')+R(12,12+i*36,42,12,'#fff','rx="4" opacity=".7"')).join(''),'layer'),[-14,-14,96,122],2);
+  if(!SET.chaukhat.L?.patti)await SET.chaukhat.banao();Q.patti=SET.chaukhat.L.patti;KINARA??=await VIG()},
+ async peeche(g,C,t,ek){const Q=this.L,s=kf(DU.dhoop,t,0),n=kf(DU.raat,t,0),khula=DU.khula!==0;poora(g);g.fillStyle='#10151f';g.fillRect(0,0,1920,1080);const q=nap(C,1),B=(l,o=1,m)=>rakh(g,C,l,{o,m,p:1});
+  if(khula)B(Q.bahar);B(Q.wall);B(Q.farsh);B(khula?Q.khula:Q.band);rakh(g,C,Q.khatka,{p:1,x:1196,y:430});if(DU.raakh!==0)B(Q.patti);
+  this.nishaan&&this.nishaan(g,C,t);
+  // roshni
+  poora(g);const cx=960*q[0]+q[1],G=g.createRadialGradient(cx,560*q[0]+q[2],60,cx+90*q[0],640*q[0]+q[2],1180*q[0]),K=n>.5?[[0,'#a9b4cc'],[.3,'#6d7a9a'],[.65,'#414d6e'],[1,'#27304a']]:[[0,'#ffffff','#fffaf0'],[.28,'#d3dde6','#ffe9c6'],[.62,'#93a4b8','#e0c39c'],[1,'#5d6e88','#a58a78']].map(([u,a,b])=>[u,mixc(a,b,s)]);for(const [u,c] of K)G.addColorStop(u,c);
+  g.save();if(khula){const x0=q[1]+(960-133*CHK.S)*q[0],y0=q[2]+(792-600*CHK.S)*q[0];g.beginPath();g.rect(0,0,1920,1080);g.rect(x0,y0,267*CHK.S*q[0],600*CHK.S*q[0]);g.clip('evenodd')}g.globalCompositeOperation='color';g.globalAlpha=n>.5?.5:.5*(1-s);g.fillStyle='#7d9cb8';g.fillRect(0,0,1920,1080);g.globalAlpha=1;g.globalCompositeOperation='multiply';g.fillStyle=G;g.fillRect(0,0,1920,1080);g.restore();g.globalCompositeOperation='source-over';
+  if(khula){const x0=q[1]+(960-133*CHK.S)*q[0],y0=q[2]+(792-600*CHK.S)*q[0];g.save();g.beginPath();g.rect(x0,y0,267*CHK.S*q[0],600*CHK.S*q[0]);g.clip();g.globalCompositeOperation='multiply';g.globalAlpha=.75*(1-s);g.fillStyle='#a9b4d0';g.fillRect(0,0,1920,1080);g.restore();
+   gol(g,C,1,960,520,640,[[0,`rgba(255,238,200,${.12+.2*s})`],[.5,`rgba(255,220,160,${.04+.09*s})`],[1,'rgba(255,214,150,0)']],'screen');
+   // farsh par dhoop: khidki ki tedhi roshni, baayin se daayin
+   if(s>.01){g.save();g.setTransform(q[0],0,0,q[0],q[1],q[2]);g.globalCompositeOperation='overlay';g.filter=`blur(${8*q[0]}px)`;const Z=g.createLinearGradient(0,792,0,1140);Z.addColorStop(0,`rgba(255,214,130,${.85*s})`);Z.addColorStop(1,`rgba(255,200,110,${.35*s})`);g.fillStyle=Z;g.beginPath();g.moveTo(846,792);g.lineTo(1096,792);g.lineTo(1500,1140);g.lineTo(1080,1140);g.fill();g.restore();poora(g);
+    // poore kamre mein garmi
+    {const W=g.createRadialGradient(cx,430*q[0]+q[2],40,cx,560*q[0]+q[2],1250*q[0]);W.addColorStop(0,`rgba(255,206,120,${.72*s})`);W.addColorStop(.5,`rgba(255,190,104,${.5*s})`);W.addColorStop(1,`rgba(240,170,100,${.3*s})`);g.globalCompositeOperation='soft-light';g.fillStyle=W;g.fillRect(0,0,1920,1080);g.globalCompositeOperation='source-over'}
+    // dhoop mein tairti dhool
+    for(let i=0;i<54;i++){const u=hash(i*1.7),v=(hash(i*3.1)+t*(.006+.01*hash(i)))%1,X=860+520*u+40*Math.sin(t*.35+i),Y=1080-700*v+18*Math.sin(t*.5+i*2),a=Math.sin(v*Math.PI)*(.35+.5*Math.abs(Math.sin(t*.7+i)))*s;g.globalAlpha=a*.8;g.fillStyle='#fff3d2';g.beginPath();g.arc(q[1]+X*q[0],q[2]+Y*q[0],(1+1.8*hash(i*5.3))*q[0],0,7);g.fill()}g.globalAlpha=1}}
+  poora(g);await ek(0,.5)},aage(){}};
+// ================= GHADI =================
+// har second par tik, b par ruk jaati hai
+const ghadiSun=(len,b,v=1)=>{const o=track(len);for(let t=0,i=0;t<b;t++,i++){const h=i%2?1900:2350;tone(o,t+.005,h,.012,.5*v);tone(o,t+.005,h*.42,.03,.22*v);tone(o,t+.03,h*1.7,.006,.12*v)}return o};

@@ -1,0 +1,7 @@
+const C1=CAM(960,540,1,1);const GJ=[760,838,.92];
+const PQ=[
+ {set:'chaukhat',cam:CAM(960,640,1,1.3),du:{khula:1,laltein:0,lakeer:4.6,nish:CHK_ANDAR},log:{guddu:{pose:'ukdoon',jagah:GJ,p:1,bhaap:false,ex:'scared',haathChalao:baazuJa('guddu',0,()=>dhadMein(GJ,340,664,520),{cheez:koylaTukda})},meenu:{pose:'ukdoon',jagah:[1200,838,.92],p:1,bhaap:false,ex:'scared'}}},
+ {set:'upar5',cam:UP5(900,0,0),du:{nish5:[['munni',.0,.2,184,1],['munni',.13,.02,176,-1],['munni',-.02,-.17,182,1]]},log:{}},
+ {set:'chaukhat',cam:CAM(960,640,1,1.3),du:{khula:1,laltein:0,lakeer:5},log:{meenu:{pose:'phaile',jagah:[700,1010,1],p:1,bhaap:false,ex:'sad',aankhBand:[[0,99]]},dadi:{pose:'jhaadu',jagah:[1250,1020,1],p:1,bhaap:false,ex:'stern',haathChalao:jhaaduHaath(()=>[-170,222,14])}}},
+ {set:'upar5',cam:UP5(1700,0,0),du:{kism:'farsh'},lao:()=>pairUparLao('meenu','dadi','bada','guddu'),upar:(g,C)=>{pairRakho(g,C,'meenu',-.4,.02,0);pairRakho(g,C,'dadi',-.13,.02,0);pairRakho(g,C,'bada',.14,.02,0);pairRakho(g,C,'guddu',.4,.02,0)},log:{}}];
+{const S={n:0,L:[],total:PQ.length+1,kaunBola:()=>''};(async()=>{try{const shots=PQ.map((x,i)=>({a:i,b:i+1,L:{},make:async function(){await SET[x.set].banao();await bhaapLao();KINARA??=await VIG();if(x.lao)await x.lao();return {}},draw:async function(g,_,t,T){SHOT=this;DU={daant:0,...x.du};const q={...x,cam:RUKA(x.cam),du:DU};if(!this.log){this.log={};for(const k in x.log)this.log[k]=taiyarKaun(k,x.log[k],9,S)}await dikhao(g,q,t,T,this,S)}}));start({rate:8e6,defs:DEFS_SAB(),shots,subs:[]})}catch(e){say(e.stack,'fail')}})()}

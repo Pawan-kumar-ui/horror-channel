@@ -1,0 +1,5 @@
+#!/bin/bash
+# Reel 2 jodna: bash insta/reel-2-jodo.sh <folder jismein g.h264 h.h264 (khada-insta.html?sc=6&sirf=g,h) aur card.h264 (reel-2.html?card) hain>
+# Dastak ki awaaz "भाप" 6:30.4 se, bolne se pehle tak.
+cd "$(dirname "$0")/.."; S="$1"; C="setparams=range=tv:color_primaries=bt709:color_trc=bt709:colorspace=bt709,format=yuv420p"
+ffmpeg -v error -y -i video-2/short/bhaap-short.mp4 -framerate 24 -i "$S/g.h264" -framerate 24 -i "$S/h.h264" -framerate 24 -i "$S/card.h264" -ss 390.4 -t 2.86 -i video-2/full/bhaap-upload.mp4 -filter_complex "[0:v]trim=end_frame=924,setpts=N/24/TB,$C[a];[1:v]setpts=N/24/TB,$C[b];[2:v]setpts=N/24/TB,$C[c];[3:v]setpts=N/24/TB,$C[d];[a][b][c][d]concat=n=4:v=1:a=0[v];[0:a]aresample=48000,atrim=0:42.541667,asetpts=PTS-STARTPTS[x];[4:a]aresample=48000,asetpts=PTS-STARTPTS,afade=t=in:d=0.1,afade=t=out:st=2.7:d=0.16,apad,atrim=0:4.5[y];[x][y]concat=n=2:v=0:a=1[s]" -map "[v]" -map "[s]" -r 24 -c:v libx264 -preset veryfast -crf 16 -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -c:a aac -b:a 192k -movflags +faststart insta/reel-2.mp4

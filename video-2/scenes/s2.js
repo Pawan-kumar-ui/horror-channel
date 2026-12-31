@@ -1,16 +1,17 @@
 // Scene 2: railgaadi. Teen shaam pehle: paanchon ki bhaap hai, asli Meenu ki bhi. Babuji ka chehra khula.
-kahani(2,{lead:1.2,tail:2.4,gaps:{4:.5,6:.5,7:.5,8:.3,9:.4,10:.6,12:2,13:.5,14:.4,16:.5,17:.5}},S=>{const A=S.at,E=S.end;
+kahani(2,{lead:1.2,tail:2.9,gaps:{4:.5,6:.5,7:.5,8:.3,9:.4,10:.6,12:2,13:.5,14:.4,16:.5,17:.5}},S=>{const A=S.at,E=S.end;
  const gh=t=>t*2.5,R1=o=>t=>{const a=gh(t)+o;return [950+330*Math.cos(a),955+(Math.sin(a)>0?140:82)*Math.sin(a)]},U1=o=>t=>Math.sin(gh(t)+o)>0;
  const g=[1,2,3,4,5].map(k=>A(7,k)),dekha=A(8)+.5,khula=A(8,1)-1.1,gayab=A(13,1)-.9,D='dadi',M='maa',G='guddu',N='meenu',B='babuji';
  const log={dadi:{ex:[[0,'love'],[A(8),'stern'],[A(14)-.5,'love'],[A(16)-.4,'stern']],nazar:[[0,'aag'],[A(2,3),'maa'],[A(5),'guddu'],[A(7),'guddu'],[A(8),'aag'],[A(12),'guddu'],[E(12)+.4,'aag'],[A(14),'guddu'],[A(14,2),'aag'],[A(16),'meenu'],[A(18),'guddu'],[A(18,1)-.2,'neeche']],bhaapAur:[g[0]]},
   maa:{nazar:[[0,'aag'],[A(2,3),'dadi'],[A(5),'guddu'],[A(7),'aag'],[A(10),'guddu'],[A(12),'dadi'],[A(15),'meenu'],[A(16),'dadi']],bhaapAur:[g[1]],haath:'shawl'},
   guddu:{nazar:[[0,'aag'],[A(7),'dadi'],[g[1]-.3,'maa'],[g[2]-.3,'meenu'],[g[3]-.3,'babuji'],[A(8),'gate'],[A(10),'dadi'],[E(12),'aag'],[A(13)-.1,'gate'],[E(13)+.3,'dadi']],ex:[[0,'normal'],[dekha,'scared'],[A(14),'normal'],[A(16,1),'scared']],bhaapAur:[g[2]]},
-  meenu:{nazar:[[0,'guddu'],[A(7),'guddu'],[A(8),'aag'],[A(10),'dadi'],[A(15),'dadi'],[A(17),'guddu'],[A(18),'dadi']],ex:[[0,'normal'],[A(12),'stern'],[A(16),'scared']],bhaapAur:[g[3]]},
+  meenu:{nazar:[[0,'guddu'],[A(7),'guddu'],[A(8),'aag'],[A(10),'dadi'],[A(15),'dadi'],[A(17),'guddu'],[A(18),'dadi']],ex:[[0,'normal'],[A(12),'scared']],bhaapAur:[g[3]]},
   babuji:{muffler:'gale',neele:false,nazar:[[0,'aag'],[A(3),'guddu'],[A(7),'guddu'],[A(8),'aag'],[A(10),'dadi'],[A(12),'dadi'],[A(16),'aag']],ex:[[0,'normal'],[A(12),'stone']],bhaapAur:[g[4]]}};
  const saaf5={dadi:{bhaapBand:[[g[0]-1.6,99]]},maa:{bhaapBand:[[g[0]-1.6,99]]},guddu:{bhaapBand:[[g[0]-1.6,99]]},meenu:{bhaapBand:[[g[0]-1.6,99]]},babuji:{bhaapBand:[[g[0]-1.6,99]]}};for(const k in saaf5){saaf5[k].bhaapAur=[g[SAB5.indexOf(k)]]}
  const daud={guddu:{jagah:R1(0),ulta:U1(0),pose:daudPose(.56),ex:'laugh',nazar:'cam',saansPer:.62,bhaapZor:.9,bhaap:[...Array(40)].map((_,i)=>A(5)-1+i*.42),chhaya:true},meenu:{jagah:R1(1.25),ulta:U1(1.25),pose:daudPose(.6,3),ex:'laugh',nazar:'cam',bhaap:[...Array(40)].map((_,i)=>A(5)-.8+i*.5)}};
  const saayaKandha={saaya:{jagah:[1560,1330,1.45],p:1.42,fog:0,roshni:0,pose:'peethKhade',bhaap:false,chhaya:false,kad:1}};
  return {k:{g,dekha,khula,gayab},du:{aag:1.05,gate:[[0,0],[khula,.9,1.5],[A(14)-.3,.0,1.2]],hawa:[[A(3)+.4,1,2.6],[khula+.2,.9,1.8],[gayab-.35,1.7,1.6],[A(18,1)+.2,.9,2]],koi:[[0,0],[khula+.7,1,1.4],[gayab,0,.28]],gateKohra:[[0,0],[khula+.4,1,1.4],[gayab+.8,.6,1]]},log,
+ parda:[[0,0,0,.7],[S.total,.9,0,0]],
  shots:[
   [0,{set:'gaon',cam:JAO(CAM(960,560,.4,1,{D:-30}),CAM(1040,600,.4,1.22,{D:30,dz:.1})),log:[]}],
   [A(1,1)-.3,{cam:JAO(CAM(300,560,.6,1.35,{sx:560,D:-150,dz:.1}),CAM(930,650,.8,1.1,{sy:560})),du:{aageKohra:1.6}}],

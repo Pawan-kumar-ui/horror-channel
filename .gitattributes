@@ -1,4 +1,5 @@
+# Files ko bilkul waisa hi rakho
 * -text
 
-# 100 MB se badi video Git LFS se jaati hai
-video-2/full/bhaap-phone.mp4 filter=lfs diff=lfs merge=lfs -text
+# Bade video Git LFS se jaate hain
+*.mp4 filter=lfs diff=lfs merge=lfs -text

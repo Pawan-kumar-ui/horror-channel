@@ -1,0 +1,167 @@
+# "राख" ki har line ka bhaav, script ke kram mein. Shabd script se aate hain, yahan sirf bhaav.
+# V vachak  D dadi  G guddu  M meenu  N munni  H bada guddu
+== 1
+G | frightened whisper, counting slowly, as if touching each footprint; the last sentence quicker
+M | hushed, tense, afraid of the answer
+G | barely a whisper, the fear sinks in
+V | hushed, close, slow, a secret
+V | slower, uneasy; long beat in the last sentence, then heavy
+V | very low, guilty, ashamed; every word clear
+N | soft, sleepy, trusting, one tiny patient question; sweet, not spooky
+== 2
+V | hushed, sudden, wide awake
+V | almost a whisper, very slow, every sentence on its own breath
+V | slower, watching it happen, holding the breath
+V | cold, puzzled fear, very quiet
+D | very soft, calm, low; gentle, not scared at all
+V | whispered, confused; the last sentence slow and strange
+V | warm, nostalgic, simple; the last sentence with a small doubt
+== 3
+V | light, playful, amused
+M | giggling, ticklish, mock annoyed
+V | light, fond, careful with the details
+V | the smile fades, thoughtful
+G | curious, innocent, pointing things out
+V | interested, then slowly uneasy
+M | suddenly quiet, chilled, very slow
+D | shouting in sudden panic, sharp
+V | shaken, quiet
+== 4
+V | warm, hushed; the second sentence slightly uneasy
+D | half sung, half spoken lullaby, slow, tender, sleepy
+D | half sung, half spoken, slower and slower, then stops as if she cannot go on
+M | sleepy, curious, soft
+D | quiet and firm, hiding a pain
+V | hushed, slow, suspense on the last word
+N | soft, sleepy, patient question; sweet, calm
+G | half asleep, mumbling
+M | awake, puzzled, whisper
+G | puzzled, a little annoyed; says the last word like the voice he heard
+M | slow whisper, the fear arrives on the last words
+V | whisper, very slow; long beat before the last two words
+V | soft, puzzled, then quietly sad
+== 5
+V | hushed, uneasy
+M | thinking aloud, slow whisper, frightened by her own question
+G | tiny, certain, scared
+M | quick whisper
+G | very quiet, scared
+V | brisk and worried, then low and determined in the last sentence
+V | very slow whisper, one breath for every short sentence
+V | fast, breathless, one push
+V | stunned, very slow, awe and fear, discovering it piece by piece
+V | whisper; tender and frightened at once
+D | very tender, calm, as to a small child in the dark
+V | quiet, cold realisation, slow
+== 6
+V | subdued, uneasy
+D | flat, tired, not looking up; the second half firm
+V | low, honest, troubled
+V | hushed, slow, suspense on the last words
+N | soft, sleepy, patient; far away
+N | the same, a little more awake, a little hopeful
+G | trembling whisper, close to tears
+N | close, very soft, hopeful, like leaning in
+G | pleading whisper, scared, persuading
+M | unsure, hesitant whisper
+G | coaxing, almost begging
+V | low, guilty, plain
+M | half sung, half spoken, shy and careful, the same tune as the lullaby
+V | whisper, relieved, then slow and frozen; the last word with wonder
+N | a happy, surprised little whisper, full of love, very close
+== 7
+V | hushed, uneasy, short sentences
+V | guilty, hurried whisper
+V | low and guilty; the second sentence friendly and close, a wink, not a sales voice
+V | hushed, slow, eerie
+G | careful, worried, soft
+M | eyes closed, dreamy, calm, smiling a little, as if repeating someone
+G | frightened, quiet
+M | dreamy, calm, soft, very sure
+G | scared, voice shaking
+M | dreamy, calm, one soft word, unhurried
+N | exactly the same soft calm word, same speed and same length as Meenu's
+G | terrified whisper, stammering slightly
+== 8
+V | determined, hushed
+G | brave little promise, whisper
+V | quiet, a little sad
+V | slow, sleepy, monotone counting feeling; wakes up on the last sentence
+V | very slow, puzzled, the fear rising; stops on the last word
+V | very quiet, slow, ice cold, every word clear
+V | dazed, low, slow; flat and empty on the last sentence
+V | very quiet, slow; heavy on the last two words
+V | hollow, close to breaking
+G | screaming, crying, desperate
+== 9
+D | shaking, sharp, out of breath, close to panic
+G | crying, ashamed, confessing in one rush; the lullaby words are spoken here, not sung
+D | broken, soft, horrified
+V | low, stunned, slow
+V | urgent, running, then colder and slower
+G | out of breath, scared, small
+D | very quiet, tender, the name comes out after a whole life of silence
+G | puzzled, soft
+D | tired, sad, slow, out of breath
+V | slow, uneasy, stops dead
+V | whisper, slow, dread
+G | whisper, wonder and fear
+D | far away in memory, slow, tender
+D | gentle at first, as to her little sister; then slower, the last words empty
+D | aching, tender, whispering
+G | innocent, crying softly, almost angry
+D | very slow, breaking, holding back tears; very quiet at the end
+== 10
+V | low, stunned, out of breath
+V | slow, frightened, watching helplessly
+G | screaming across the water, desperate
+N | soft, calm, happy, a little cross at the noise; not scary
+V | strained, breathless, then slow and cold
+M | half sung, half spoken lullaby, eyes closed, dreamy, very calm
+V | low, short, frightened
+D | terrified, urgent, voice cracking, commanding
+M | half sung, half spoken, dreamy, calm, slower
+V | slow, awed, proud and frightened
+== 11
+M | half sung, half spoken, dreamy, calm, cut off at the end
+D | a loud cry across the water, a whole life of love in one word
+V | hushed, everything stands still
+N | small, calm, curious
+D | trembling, tender, almost laughing and crying
+N | stubborn, calm, a little suspicious, then curious, slow
+D | very gentle, coaxing, smiling through tears, slow
+V | whisper, wonder, very slow
+N | recognising her, a tiny breathless whisper full of love
+V | soft, relieved; the last sentence quiet and heavy
+N | sleepy, trusting, hopeful
+D | very quiet, breaking on the last words
+D | crying quietly, guilty, barely able to speak
+N | calm, simple, loving
+N | even softer, smiling, simple and warm
+V | very moved, slow, quiet
+N | tired, sweet, asking a favour
+D | half sung, half spoken, trembling with tears, the same tune, slower
+N | soft, sleepy, patient, exactly like every time before
+V | very quiet, firm, moved
+D | half sung, half spoken, at last the final line; slow, loving, letting go
+N | excited little whisper
+D | a warm, tearful whisper
+N | delighted, amazed, laughing softly, wide awake for the first time
+== 12
+M | weak, sleepy, soft, just woken up
+V | gentle, amazed, quiet
+V | warm, peaceful, slow
+V | hushed, waiting, tender
+V | very soft, a peaceful sadness
+D | a long peaceful breath of a voice, content, almost a smile
+== 13
+V | plain, quiet, sad
+V | intimate, tired, honest, slow
+H | half sung, half spoken, alone at night, soft, a little rough; stops with a lump in the throat
+V | choked, very quiet
+D | soft, sleepy, patient question, asked just the way Munni always asked; tender, close
+V | very moved, slow, understanding at last
+V | calm, intimate, slow; a small, strange smile on the last words
+V | very low, slow, final
+V | friendly, close, honest question to the listener
+V | warm, soft, like saying good night

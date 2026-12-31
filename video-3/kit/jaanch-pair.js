@@ -1,0 +1,2 @@
+SET.pp={aag:{x:0,y:0},disha:1,seat:{},chhaya:false,kinare:null,async banao(){this.b=[];for(const s of [footBig3('d'),footBig3('d',{rot:20,leg:[-60,-330]}),wrapBig3('g',{}),pinchBig3('g',{}),reachBig3('g',{curl:12}),reachBig3('g',{curl:0})])this.b.push(await chitra(s,[-320,-380,700,620],1))},peeche(g,C,t){g.fillStyle='#567';g.fillRect(0,0,1920,1080);this.b.forEach((z,i)=>g.drawImage(z.b,(i%3)*640,Math.floor(i/3)*540,640,560))},aage(){}};
+dekho([{set:'pp',cam:RUKA(CAM(960,540,1,1)),du:{},log:{}}]);
