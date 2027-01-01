@@ -1,7 +1,7 @@
 # "राख" ki har line ka bhaav, script ke kram mein. Shabd script se aate hain, yahan sirf bhaav.
 # V vachak  D dadi  G guddu  M meenu  N munni  H bada guddu
 == 1
-G | frightened whisper, counting slowly, as if touching each footprint; the last sentence quicker
+G | frightened whisper, counting slowly, as if touching each footprint; the last sentence quicker, afraid
 M | hushed, tense, afraid of the answer
 G | barely a whisper, the fear sinks in
 V | hushed, close, slow, a secret
@@ -25,12 +25,12 @@ G | curious, innocent, pointing things out
 V | interested, then slowly uneasy
 M | suddenly quiet, chilled, very slow
 D | shouting in sudden panic, sharp
-V | shaken, quiet
+V | shaken, quiet; quicker on the broom
 == 4
-V | warm, hushed; the second sentence slightly uneasy
+V | warm, hushed; each sentence a little more uneasy
 D | half sung, half spoken lullaby, slow, tender, sleepy
 D | half sung, half spoken, slower and slower, then stops as if she cannot go on
-M | sleepy, curious, soft
+M | the first word soft and curious, like a child asking for more of a story; then sleepy, a little pleading
 D | quiet and firm, hiding a pain
 V | hushed, slow, suspense on the last word
 N | soft, sleepy, patient question; sweet, calm
@@ -61,7 +61,7 @@ V | hushed, slow, suspense on the last words
 N | soft, sleepy, patient; far away
 N | the same, a little more awake, a little hopeful
 G | trembling whisper, close to tears
-N | close, very soft, hopeful, like leaning in
+N | close, very soft; the first word exactly as always, a small pause, then hopeful, sweet, a little pleading, like leaning in; never angry
 G | pleading whisper, scared, persuading
 M | unsure, hesitant whisper
 G | coaxing, almost begging
@@ -74,7 +74,7 @@ V | hushed, uneasy, short sentences
 V | guilty, hurried whisper
 V | low and guilty; the second sentence friendly and close, a wink, not a sales voice
 V | hushed, slow, eerie
-G | careful, worried, soft
+G | careful, worried, soft; the last words begging
 M | eyes closed, dreamy, calm, smiling a little, as if repeating someone
 G | frightened, quiet
 M | dreamy, calm, soft, very sure
@@ -95,9 +95,9 @@ V | hollow, close to breaking
 G | screaming, crying, desperate
 == 9
 D | shaking, sharp, out of breath, close to panic
-G | crying, ashamed, confessing in one rush; the lullaby words are spoken here, not sung
+G | crying, ashamed, confessing; the lullaby words are spoken here, not sung; the last sentence smaller and smaller
 D | broken, soft, horrified
-V | low, stunned, slow
+V | low, stunned, slow; "पार" and "पास" stressed and perfectly clear, so nobody can mix them up
 V | urgent, running, then colder and slower
 G | out of breath, scared, small
 D | very quiet, tender, the name comes out after a whole life of silence
@@ -106,8 +106,8 @@ D | tired, sad, slow, out of breath
 V | slow, uneasy, stops dead
 V | whisper, slow, dread
 G | whisper, wonder and fear
-D | far away in memory, slow, tender
-D | gentle at first, as to her little sister; then slower, the last words empty
+D | far away in memory, slow, tender; fear of that night on the last words
+D | gentle at first, as to her little sister; then slower; the last words very small and guilty
 D | aching, tender, whispering
 G | innocent, crying softly, almost angry
 D | very slow, breaking, holding back tears; very quiet at the end
@@ -121,7 +121,7 @@ M | half sung, half spoken lullaby, eyes closed, dreamy, very calm
 V | low, short, frightened
 D | terrified, urgent, voice cracking, commanding
 M | half sung, half spoken, dreamy, calm, slower
-V | slow, awed, proud and frightened
+V | slow, awed, proud and frightened; weight on "उसी पानी में"
 == 11
 M | half sung, half spoken, dreamy, calm, cut off at the end
 D | a loud cry across the water, a whole life of love in one word

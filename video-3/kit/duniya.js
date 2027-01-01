@@ -38,8 +38,8 @@ const DHAAR='M-15,44 C-24,34 -20,16 -17,2 C-16,-14 -25,-24 -23,-36 C-19,-49 7,-5
 const UNGLI={munni:[[15,-60,9,10],[1.6,-64,5.6,6.8],[-9,-61.4,5,6],[-17.6,-55.6,4.7,5.4],[-25,-47.6,4.2,4.8]],
  meenu:[[13.5,-59,7.4,9.6],[1,-68,5.2,11.5],[-8.6,-61,4.8,7.6],[-16,-54.6,4.3,6.2],[-22,-46,3.8,5]],     // doosri ungli sabse lambi
  dadi:[[14,-57,8.6,10],[1.4,-61,5.6,8.6],[-8.2,-58,5.2,7.6],[-16.6,-52.4,4.8,6.6],[-20.5,-40,6.6,4.2]],     // baayin chhoti ungli andar mudi hui
- bada:[[14,-59,9,10],[1,-63,6,8.6],[-9.4,-60,5.4,7.6],[-18,-54,5,6.6],[-21.5,-41,7,4.4]]};UNGLI.guddu=UNGLI.munni;
-const PAIRP=k=>{const C1=k==='munni'||k==='guddu'?1.06:k==='meenu'?.92:1.04;return `<g transform="scale(${C1},1)"><path d="${DHAAR}"/>${UNGLI[k].map(([x,y,a,b],i)=>`<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" transform="rotate(${(i-1)*-6+(k==='dadi'||k==='bada')*(i===4)*-34} ${x} ${y})"/>`).join('')}</g>`};
+ bada:[[14,-59,9,10],[1,-63,6,8.6],[-9.4,-60,5.4,7.6],[-18,-54,5,6.6],[-25.6,-45,4.7,5.8]]};UNGLI.guddu=UNGLI.munni;
+const PAIRP=k=>{const C1=k==='munni'||k==='guddu'?1.06:k==='meenu'?.92:1.04;return `<g transform="scale(${C1},1)"><path d="${DHAAR}"/>${UNGLI[k].map(([x,y,a,b],i)=>`<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" transform="rotate(${(i-1)*-6+(k==='dadi')*(i===4)*-34} ${x} ${y})"/>`).join('')}</g>`};
 window.PAIRP=PAIRP;
 // har zameen par nishaan: [gehra, kinara, andar ki chamak]
 const NISH={paala:['#3c4a55','#eef6fb','#26323c'],raakh:['#5e5957','#eef1f2','#3f3936'],farsh:['#dfe5e9','#c3ccd3','#eef2f4'],geela:['#33261b','#5a4632','#201710']};

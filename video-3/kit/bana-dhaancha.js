@@ -6,6 +6,7 @@ let b=bad(fs.readFileSync(p+'bol.js','utf8'),[
  ["'चौकीदार':'chauk'}","'चौकीदार':'chauk','मुन्नी':'munni'}"],["'chauk':[-19,.08,.55]}","'chauk':[-19,.08,.55],'munni':[-19,.08,.5]}"],
  // chuppi: script mein likhi "[2 second चुप्पी]" -> CHUP[scene][line] = second
  ["o[n]=[...s.matchAll(/^> \\*\\*(.+?):\\*\\* (.+)$/gm)].map(m=>[m[1],m[2].trim()])","o[n]=[...s.matchAll(/^> \\*\\*(.+?):\\*\\* (.+)$/gm)].map(m=>[m[1],m[2].trim()]);CHUP[n]={};let k=0;for(const l of s.split('\\n')){if(/^> \\*\\*(.+?):\\*\\* /.test(l))k++;const m=l.match(/^\\*\\*\\[(\\d+) second चुप्पी/);if(m)CHUP[n][k]=+m[1]}"],
+ ["cues.push({at,b:await new OfflineAudioContext(2,SR,SR).decodeAudioData(await r.arrayBuffer())","const kb=await new OfflineAudioContext(2,SR,SR).decodeAudioData(await r.arrayBuffer());/* kato: cue ka sirf pehla hissa */if(c.kato)for(let q=0;q<kb.numberOfChannels;q++){const d=kb.getChannelData(q),K=c.kato*SR,F=.12*SR;for(let i=0;i<d.length;i++)d[i]*=Math.max(0,Math.min(1,(K-i)/F))}cues.push({at,b:kb"],
  ["const DABI=[];","const DABI=[],CHUP={};"],["return {script,","return {CHUP,script,"]]);
 fs.writeFileSync(o+'bol3.js','// bana-dhaancha.js ne video-2/kit/bol.js se banayi. Yahan haath se mat badlo.\n'+b);
 let k=bad(fs.readFileSync(p+'kahani.js','utf8'),[
@@ -16,4 +17,4 @@ let k=bad(fs.readFileSync(p+'kahani.js','utf8'),[
  ["L=tm.L,S={n,","L=saathKaro(tm,opt.saath),S={n,"],["const UJ_SET=","const saathKaro=(tm,sa={})=>{const L=tm.L;for(const i in sa){const a=L[i-1],b=L[sa[i]-1],hil=(l,d)=>{l.a+=d;l.b+=d;l.ph=l.ph.map(([p,q,...z])=>[p+d,q+d,...z])},d=b.a-a.a,e0=a.b;hil(a,d);const e=Math.max(a.b,b.b)-e0;L.slice(+i).forEach(l=>hil(l,e));tm.total+=e}return L};\nconst UJ_SET="],
  ["m={...base,...(z.set&&z.set!=='aangan'?{jagah:undefined}:{}),...o}","m={...(set.pSab?{p:set.pSab}:{}),...(set.bhaapNahi?{bhaap:false}:{}),...base,...(z.jagahSab||!base.jagahSet||base.jagahSet===z.set?{}:{jagah:undefined}),...o}"],
  ["defs:DEFS_SAB()","defs:DEFS_SAB()+(window.DEFS3K||'')"]]);
-fs.writeFileSync(o+'kahani3.js','// bana-dhaancha.js ne video-2/kit/kahani.js se banayi. Yahan haath se mat badlo.\n'+k);console.log('bane');
+fs.writeFileSync(o+'kahani3.js','// bana-dhaancha.js ne video-2/kit/kahani.js se banayi. Yahan haath se mat badlo.\n'+k);fs.writeFileSync(o+'kaato3.html',bad(fs.readFileSync(p+'kaato.html','utf8'),[['src="engine.js"','src="../../video-2/kit/engine.js"'],['src="bol.js"','src="bol3.js"']]));console.log('bane');

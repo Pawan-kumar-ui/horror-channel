@@ -1,7 +1,7 @@
 // Scene 2: raakh dab rahi thi. Raat, kundi lagi, laltein dheemi.
 SET.kamra3.shaam=1;
-kahani(2,{lead:1.1,tail:1.0,gaps:{1:.5,2:.2,3:.5,4:.7,5:.7,6:.9}},S=>{const A=S.at,E_=S.end;
- const p1=A(2,0)+.55,p2=A(3,0)+.15,p3=A(3,2)+.2,p4=A(4,1)-.1,p5=A(4,1)+1.0,jaaga=A(1,0)+.9;
+kahani(2,{lead:.55,tail:1.0,gaps:{1:.25,2:.2,3:.5,4:.7,5:.7,6:.9}},S=>{const A=S.at,E_=S.end;
+ const p1=A(2,0)+.4,p2=A(3,0)+.15,p3=A(3,2)+.2,p4=A(4,1)-.1,p5=A(4,1)+1.0,jaaga=A(1,0)+.9;
  // darwaze se Guddu ki khaat ki taraf, tedhe
  const nish=[['munni',196,892,196,1,p1,1.5],['munni',246,910,166,-1,p2,1.3],['munni',330,962,122,1,p3,1.0],['munni',430,1000,98,-1,p4,.8],['munni',540,1012,78,1,p5,.8]];
  const raat={laltein:.42,meenuSoyi:0,daant:0,nish};
@@ -10,7 +10,7 @@ kahani(2,{lead:1.1,tail:1.0,gaps:{1:.5,2:.2,3:.5,4:.7,5:.7,6:.9}},S=>{const A=S.
  const ghar={laltein:1,shaam:1,meenuSoyi:0,bichhi:[[A(7,3)-.4,.18],[A(7,3)+.6,1,E_(7)-A(7,3)]]},hx=T=>kf([[0,20+400*.18],[A(7,3)+.6,420,E_(7)-A(7,3)]],T);
  return {du:raat,parda:[[A(7)-.3,.55,.05,.6,'bhaap']],
  tracks:len=>AW3(S,len,{jheengur:[[0,.8],[p1-.35,.8],[p1-.3,0],[A(7)-.3,0],[A(7)+.5,.4],[S.total,.4]],tr:[[raakhDabSun(len,[[p1,1,-.6],[p1+.75,.8,-.6],[p2,1,-.5],[p2+.65,.8,-.5],[p3,.7,-.4],[p4,.7,-.3],[p5,.7,-.2]]),.75,.1],
-  [saansSun(len,[[jaaga+.3,'guddu',.7],[p1+1.7,'guddu',1],[p2+1.5,'guddu',.9],[A(4)-.4,'guddu',1.1],[E_(5)+.2,'guddu',.8]]),-3,.1],[goonj(len),[[0,0],[p2+1,0],[A(4),.09],[A(5)-.1,.13],[A(5),0],[A(6),.05],[A(7)-.4,0]]],[loriSun(len,[[0,A(7)-.1,E_(7,1)+1.4],[1,A(7,3),E_(7,3)+1]]),.09,.5]],
+  [saansSun(len,[[jaaga+.3,'guddu',.7],[p1+1.7,'guddu',1],[p2+1.5,'guddu',.9],[E_(5)+.2,'guddu',.8]]),-3,.1],[goonj(len),[[0,0],[p2+1,0],[A(4),.09],[A(5)-.1,.13],[A(5),0],[A(6),.05],[A(7)-.4,0]]],[loriSun(len,[[0,A(7)-.1,E_(7,1)+1.4],[1,A(7,3),E_(7,3)+1]]),.09,.5]],
   dhun:{bich:[[0,0],[A(4)-.2,0],[A(4)+1.2,.08],[A(5)-.15,.08],[A(5)-.05,0],[A(6),.05],[E_(6),.07],[A(7)-.3,0]],chup:[[p1-.3,p2+1.5]]}}),
  shots:[
   [0,{set:'kamra3',log:{meenu,guddu},cam:JAO(RC(710,560,1.34),RC(640,600,1.5))}],

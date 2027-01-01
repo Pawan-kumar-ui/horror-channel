@@ -1,6 +1,6 @@
 // Scene 8: main jaagta rahunga. Raakh ka ghera, chhota haath, khaali khaat.
 SET.farsh3.nishaan=(g,C,t)=>{if(!DU.subah)return;const K=SET.farsh3.raste;if(!K)return;NIS3(g,C,'munni',K.AND);NIS3(g,C,'meenu',K.BM);NIS3(g,C,'munni',K.BN)};
-kahani(8,{lead:.6,tail:1.6,gaps:{1:.5,2:.7,3:.6,4:.6,6:3.3,7:1.6,8:.4,9:.9}},S=>{const A=S.at,E_=S.end;
+kahani(8,{lead:.6,tail:1.6,gaps:{1:.5,2:.7,3:1.6,4:.6,6:3.3,7:1.6,8:.4,9:.9}},S=>{const A=S.at,E_=S.end;
  const g2=A(1,1)-.1,khulna=A(7,1)-.15,bujh=E_(6)+.35,subah=A(7)-.7,k3=A(3)-.35;
  const lal=[[0,.9],[A(4)-.2,.85],[A(4,1),.6,.5],[A(4,2),.42,.5],[A(4,3),.28,.6],[A(5),.2,.8],[A(6),.16]];
  const meenu={pose:'khaat',haath:'pakda',jagah:[522,803,.9],kram:1,ex:[[0,'half'],[A(3)-.3,'sad'],[A(4)-.3,'scared']],nazar:[[0,'guddu'],[A(2)+.4,'guddu'],[A(3)-.2,[-7,3,-3,0,-2]],[A(4),[-5,4,-2,0,-1]]],aankhBand:[[A(4,1)+.3,999]],roshni:[[0,1],[A(4)-.2,1],[A(5)-.2,.12,A(5)-A(4)]]};
@@ -22,7 +22,7 @@ kahani(8,{lead:.6,tail:1.6,gaps:{1:.5,2:.7,3:.6,4:.6,6:3.3,7:1.6,8:.4,9:.9}},S=>
   if(chhota){const lit=ss(A(6)-1.3,A(6)+.35,T)*(1-ss(bujh-.05,bujh+.22,T))*(.93+.07*kaanp(T));golaRoshni(g,930,600,820,lit)}else golaRoshni(g,900,590,1500,.97)};
  return {du:{laltein:lal,meenuSoyi:0,daant:0,gheraK:1},parda:[[k3,.35,.1,.4]],
  tracks:len=>AW3(S,len,{jheengur:[[0,.7],[A(4,3)-.2,.7],[A(4,3)+.2,0]],tr:[[raakhDabSun(len,[...Array(Math.ceil((g2+.2)/.42))].map((_,i)=>[.1+i*.42,.55+.2*(i%2),i%2?.3:-.3])),.4,.1],[phoonkSun(len,bujh),.5,.15],[goonj(len),[[0,0],[A(4,3)-.1,0],[A(4,3)+.6,.09],[A(5,1),.12],[E_(5),.1],[E_(5)+.6,.03],[A(6),.1],[bujh,.12],[bujh+.1,0],[A(8),0],[A(9),.07],[E_(9),.05],[A(10)-.2,0]]],
-  [saansSun(len,[[A(4,3)+.6,'guddu',.8],[E_(5)+.7,'guddu',.9],[subah+.4,'guddu',.9],[E_(7)+.3,'guddu',1.1]]),-4,.1],[raakhDabSun(len,[[khulna+.1,.35,0],[khulna+.8,.3,.1]]),.4],[chidiyaSun(len,subah+1,S.total,.7),.07,.4],[dhadkan(len,[[A(5,1),bujh-.1,74,.7,96]]),.3]],
+  [saansSun(len,[[A(4,3)+.6,'guddu',.8],[E_(5)+.7,'guddu',.9],[E_(7)+.3,'guddu',1.1]]),-4,.1],[raakhDabSun(len,[[khulna+.1,.35,0],[khulna+.8,.3,.1]]),.4],[chidiyaSun(len,subah+1,S.total,.7),.07,.4],[dhadkan(len,[[A(5,1),bujh-.1,74,.7,96]]),.3]],
   dhun:{bich:[[0,0],[1,.05],[A(3),.06],[A(4),.05],[A(4,3)-.1,.05],[A(4,3),0],[A(8)-.2,0],[A(8)+.6,.06],[E_(9),.05],[A(10)-.3,0]],lori:[],chup:[[A(5),A(7)]]}}),
  shots:[
   [0,{set:'farsh3',du:{ujala:.7,ghera:t=>ghF(t),soye:[],upar3:ghera},lao,log:{},cam:JAO(SET.farsh3.CAM(1.7,.86,560),SET.farsh3.CAM(1.72,.72,640))}],
@@ -34,9 +34,9 @@ kahani(8,{lead:.6,tail:1.6,gaps:{1:.5,2:.7,3:.6,4:.6,6:3.3,7:1.6,8:.4,9:.9}},S=>
   [A(4,3)-.15,{set:'kamra3',log,cam:DHEERE(RC(700,570,3.9),.04)}],
   [A(5)-.3,{set:'kamra3',log,cam:(u,T)=>camBich(RC(640,590,3.0),RC(610,745,4.4),naram(T,A(5)+.5,A(5,1)+1.1))}],
   [Math.min(E_(5)+.55,A(6)-1.35),{lao:()=>haathLao(1),draw:haathDraw(1)}],
-  [subah,{lao:async()=>({bg:await haathBg({laltein:0,subah:1}),h:await Promise.all([0,1,2].map(i=>cheez(mutthiKhul(i)+(i?hatheliRaakh():''),[-900,-420,1600,840],1.5,[-300,-500,900],.9)))}),draw:async(g,t,T,sh)=>{THAND='#b9cbdb';DU={...DU,aag:.15};const L=sh.L;bichhao(g,L.bg,t,{z:1.12,x:-t*4});const u=T-khulna,i=u<0?0:u<.42?1:2,P={x:900,y:590+3*Math.sin(T*1.7)-6*ss(0,.6,u),s:1.22*(1+.012*t)};poora(g);rakhCheez(g,L.h[i],T,{...P,R:.55});if(i&&u<.6||u>.42&&u<.54){const j=u<.42?0:1,k=1-ss(j?.42:0,j?.52:.1,u);if(k>.02){g.globalAlpha=k;rakhCheez(g,L.h[j],T,{...P,R:.55,o:k});g.globalAlpha=1}}
+  [subah,{lao:async()=>({bg:await haathBg({laltein:0,subah:.7}),h:await Promise.all([0,1,2].map(i=>cheez(mutthiKhul(i)+(i?hatheliRaakh():''),[-900,-420,1600,840],1.5,[-300,-500,900],.9)))}),draw:async(g,t,T,sh)=>{THAND='#b9cbdb';DU={...DU,aag:.15};const L=sh.L;bichhao(g,L.bg,t,{z:1.12,x:-t*4});const u=T-khulna,i=u<0?0:u<.42?1:2,P={x:900,y:590+3*Math.sin(T*1.7)-6*ss(0,.6,u),s:1.22*(1+.012*t)};poora(g);rakhCheez(g,L.h[i],T,{...P,R:.55});if(i&&u<.6||u>.42&&u<.54){const j=u<.42?0:1,k=1-ss(j?.42:0,j?.52:.1,u);if(k>.02){g.globalAlpha=k;rakhCheez(g,L.h[j],T,{...P,R:.55,o:k});g.globalAlpha=1}}
     if(u>.05)raakhDhaar(g,T,1010,650,520,{n:60,w:120,s:3,a:.6*(1-ss(.8,2.6,u))});wash(g,'multiply',900,560,1300,[[0,'#eef4f8'],[1,'#5d7590']]);const k=1-ss(subah,subah+.6,T);if(k>0){poora(g);g.globalAlpha=k;g.fillStyle='#000';g.fillRect(0,0,1920,1080);g.globalAlpha=1}}}],
-  [A(8)-.45,{set:'farsh3',du:{laltein:0,subah:.8,ghera:1,soye:['khaali'],upar3:khaali},lao,log:{},cam:JAO(SET.farsh3.CAM(1.5,.95,500),SET.farsh3.CAM(1.2,1.0,600))}],
-  [A(9)-.3,{set:'farsh3',du:{laltein:0,subah:.8,ghera:1,soye:['khaali'],upar3:khaali},lao,log:{},cam:JAO(SET.farsh3.CAM(.62,1.3,1150),SET.farsh3.CAM(.5,1.02,1450))}],
-  [A(10)-.8,{set:'chaukhat',du:{khula:1,laltein:0,lakeer:5,nish:CHK_BAHAR},log:{guddu:{pose:'peethKhade',jagah:[960,812,.8],p:1,bhaap:false,kaanpe:[[0,0],[A(10),.6]]}},cam:JAO(CAM(960,660,1,1.5),CAM(960,600,1,1.08))}]
+  [A(8)-.45,{set:'farsh3',du:{laltein:0,subah:.6,ghera:1,soye:['khaali'],upar3:khaali},lao,log:{},cam:JAO(SET.farsh3.CAM(1.5,.95,500),SET.farsh3.CAM(1.2,1.0,600))}],
+  [A(9)-.3,{set:'farsh3',du:{laltein:0,subah:.6,ghera:1,soye:['khaali'],upar3:khaali},lao,log:{},cam:JAO(SET.farsh3.CAM(.62,1.3,1150),SET.farsh3.CAM(.5,1.02,1450))}],
+  [A(10)-.8,{set:'chaukhat',du:{khula:1,bhor:.75,laltein:0,lakeer:5,nish:CHK_BAHAR},log:{guddu:{pose:'peethKhade',jagah:[960,812,.8],p:1,bhaap:false,kaanpe:[[0,0],[A(10),.6]]}},cam:JAO(CAM(960,660,1,1.5),CAM(960,600,1,1.08))}]
  ]}});

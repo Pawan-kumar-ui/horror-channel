@@ -22,6 +22,8 @@ rep("t>5?.93","t>CHHUA?.93");
 // Dadi: aankh band, jab tak bolne wali na ho. muh asli bol ke saath
 rep("const dk=(t%4.7>4.35&&t%4.7<4.5)?1:0;const bol=t>DADIBOL&&t<DADIBOL+1.45&&","const dk=t<JAAGI||(t%4.7>4.35&&t%4.7<4.5)?1:0;const bol=BOLI.some(([a,b])=>t>a&&t<b)&&");
 rep("if(n.t!=null){a=ss(n.t,n.t+.34,t);if(a<=0)continue}","");rep("if(n.t!=null&&t<n.t+.9)","if(false)");
+// audit 7: Guddu, Dadi (aur soyi Meenu) aas-paas ke shots jitne ujle
+rep('900,.98)','900,1.38)');rep('760,.92)','760,1.55)',1);
 s=s.replace(/^\/\/.*\n/,'');
 fs.writeFileSync(p+'kit/raakh5.js','// bana-raakh5.js ne namoona/raakh.js se banayi (wahi manzoor shot, samay khula). Yahan haath se mat badlo.\nconst R5=(()=>{\n'+s+`
 let L5=null;return {lao:async()=>L5??=await banao(),chitra:(g,T)=>chitra5(g,L5,T),lagi:()=>L5.lagi,

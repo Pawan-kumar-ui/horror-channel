@@ -20,7 +20,7 @@ kahani(7,{lead:.5,tail:2.4,saath:{11:10},gaps:{1:.5,2:.6,3:1.1,4:1.3,5:.5,6:.5,7
  tracks:len=>AW3(S,len,{jheengur:[[0,0],[l4,0],[l4+.8,.5],[A(10)-.3,.42],[band,.35],[band+.04,0]],tr:[[chidiyaSun(len,l3-.2,l4-.3,.7),[[0,0],[l3-.2,0],[l3+.1,.1],[l4-.4,.08],[l4,0]],.3],
   [hawaSun(len,{jh:new Float32Array(Math.ceil(len/SR*KADAM_)+4).map((_,i)=>.2+.08*Math.sin(i/KADAM_*.6))},[[0,1]]),[[0,0],[l4,0],[l4+.8,.4],[band,.4],[band+.04,0]],.05],
   [jhaaduSun(len,[0,1,2,3,4,5].map(i=>[l2+.1+i*.68,.5,.6]).filter(([t])=>t<l2b+.6)),.12,.1],[saansSun(len,[[l1b+.5,'guddu',.9],[l2b+1.15,'guddu',1.1],[E_(12)+.35,'guddu',1]]),-4,.1],[charrSun(len,[[l2b+.75,.7,.7,0]]),-10,.2],
-  [koylaSun(len,[[nav,.7,.9],[nav+.75,.5,.8],[A(3,2),.5,1],[A(3,2)+.55,.5,1],[A(3,2)+1.2,.45,1],[A(3,2)+1.7,.4,1]]),.12,.1],
+  [koylaSun(len,[[nav-.25,.55,.9],[nav+.3,.4,.8],[nav+.6,.6,1],[A(3,2)-.35,.5,1],[A(3,2)+.1,.4,1],[A(3,2)+.4,.35,1]]),.12,.1],
   [naavCharr(len,jh,band,.8),[[0,0],[jh,.05],[jh+2,.13],[l6,.17],[l10,.22],[band-.02,.22],[band,0]],.25],[goonj(len),[[0,.03],[l2b+.8,.05],[l3,0],[l4,0],[l8,0],[l8+.6,.05],[band-.05,.1],[band,0]]]],
   dhun:{bich:[[0,0],[l4+.5,0],[l4+2,.05],[jh,.06],[l8,.06],[l10,0]],chup:[[l10+.2,S.total]]}}),
  shots:[
@@ -30,7 +30,7 @@ kahani(7,{lead:.5,tail:2.4,saath:{11:10},gaps:{1:.5,2:.6,3:1.1,4:1.3,5:.5,6:.5,7
   [l2b,{set:'kamra3',du:{laltein:0,subah:.62,meenuSoyi:0,nish:[]},log:{meenu:mS,guddu:gu,dadi:dS},cam:(u,T)=>camBich(RC(860,680,1.35),RC(1030,670,1.35),ss(0,1,u))}],
   [l2c,{set:'kamra3',du:{laltein:0,subah:.62,meenuSoyi:0,nish:[]},log:{guddu:{...gu,haathChalao:undefined}},cam:DHEERE(RC(470,790,3.0),.05)}],
   [Math.max(l2c+1.5,A(2,2)+1.3),{set:'kamra3',du:{laltein:0,subah:.62,meenuSoyi:0,daant:0,nish:[]},log:{dadi:{pose:'leti',jagah:JAGD,ex:'naram',aankhBand:[[0,999]],jhuk:[[0,[-5,0,3]],[l2c+1.6,[2,0,0]]]}},cam:JAO(RC(1470,690,2.2),RC(1440,690,2.6))}],
-  [l3,{set:'chaukhat',du:din,lao:async()=>{await koylaChitra();return {}},log:{guddu:{pose:'khade',jagah:G3,p:1,bhaap:false,kram:2,ex:'sad',nazar:[[0,[-2,9,-1,0,5]],[nav+.4,[-9,1,-5,0,0]],[A(3,2)+1.2,'cam']]}},beech:(g,C,T)=>{const k=(a,d)=>clamp((T-a)/d);koylaChitraDikhao(g,C,[k(nav,1.2),k(A(3,2)-.05,.95),k(A(3,2)+1.0,.8),k(A(3,2)+1.75,.35)])},cam:(u,T)=>camBich(CAM(735,600,1,2.3),CAM(395,500,1,2.05),naram(T,nav-.6,nav+.5))}],
+  [l3,{set:'chaukhat',du:din,lao:async()=>{await koylaChitra();return {}},log:{guddu:{pose:'khade',jagah:G3,p:1,bhaap:false,kram:2,ex:'sad',nazar:[[0,[-2,9,-1,0,5]],[nav+.4,[-9,1,-5,0,0]],[A(3,2)+1.2,'cam']]}},beech:(g,C,T)=>{const k=(a,d)=>clamp((T-a)/d);koylaChitraDikhao(g,C,[k(nav-.25,.9),k(nav+.6,.7),k(A(3,2)-.35,.8),k(A(3,2)+.4,.35)])},cam:(u,T)=>camBich(CAM(735,600,1,2.3),CAM(395,500,1,2.05),naram(T,nav-.6,nav+.5))}],
   [l4,{set:'aangan3',du:shaam,log:{meenu:M7},cam:JAO(CAMM(-.3,8,.75,1.06,{sy:560,H:.2}),CAMM(-.85,8.6,.75,1.3,{sy:560,H:.2}))}],
   [l5,{set:'aangan3',du:shaam,log,cam:JAO(CAMM(-.4,10,.5,2.2,{sy:560,H:.2}),CAMM(-.42,10,.5,2.5,{sy:560,H:.2}))}],
   [l6,{set:'aangan3',du:shaam,log,cam:DHEERE(CAMM(-1.0,10.2,.62,5.4,{sy:560,H:.2}),.06)}],

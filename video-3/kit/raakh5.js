@@ -21,12 +21,12 @@ async function banao(){seed3=55;const L={};
  L.lal=await bake(lantern3({on:true,k:.72}),[-110,-270,220,300],1);
  const kh=async(inner,V,x,y,r,k,sc=1.2)=>rang2(await bake(inner,V,sc),raat(LX-x,LY-90-y,r,k));
  const [gx,gy,gw]=JAGAH3.khaatG,[dx,dy,dw]=JAGAH3.khaatD;
- L.khG=await kh(TR(0,0,1,cot3(gw,170,{sag:22}))+TR(14,-10,1,meenuSoyi(gw-16)),[-60,-260,gw+130,470],gx,gy,760,.92);
+ L.khG=await kh(TR(0,0,1,cot3(gw,170,{sag:22}))+TR(14,-10,1,meenuSoyi(gw-16)),[-60,-260,gw+130,470],gx,gy,760,1.55);
  L.khD=await kh(TR(0,0,1,cot3(dw,170,{sag:22})),[-60,-100,dw+120,310],dx,dy,760,1);
  // Guddu
  const as=aasteen,hh=haath2;aasteen=(p,...a)=>p[0]>3?'':as(p,...a);haath2=()=>'';let dhad;try{dhad=bina(['bandarTopi'],()=>gudduB({haath:'taap'}))}finally{aasteen=as;haath2=hh}
  const god=cloth3('M-156,322 C-176,262 -140,212 -84,206 C-40,226 40,228 96,208 C150,214 182,262 168,322 C80,338 -60,338 -156,322Z',KAMBAL,[[-90,212,-120,270,-116,326,16],[-20,226,-30,280,-22,330,14],[70,218,96,270,88,326,16]],kambalDhaari,-160,172)+hand3(-46,206,1,SKN.g,1);
- const GX=GU.x,GY=GU.y,gk=s=>[(LX-GX)/s,(LY-90-GY)/s];const G=(inner,V)=>bake(inner,V,1.25).then(z=>rang2(z,raat(...gk(GU.s),900,.98)));
+ const GX=GU.x,GY=GU.y,gk=s=>[(LX-GX)/s,(LY-90-GY)/s];const G=(inner,V)=>bake(inner,V,1.25).then(z=>rang2(z,raat(...gk(GU.s),900,1.38)));
  L.gDhad=await G(dhad+god,[-220,70,440,290]);
  const sir=(ex,o)=>G(aankh(o,()=>bandarTopi(guddu3({ex,lx:6,ly:2}))),[-170,-220,340,400]);
  L.gS=[await sir('scared',{dx:3,dy:7,khuli:1}),await sir('scared',{dx:0,dy:0,khuli:0}),await sir('scared',{dx:9,dy:-1,khuli:1}),await sir('khula',{dx:9,dy:-1,khuli:1}).catch(()=>null),await sir('scared',{dx:9,dy:0,khuli:0})];
@@ -36,7 +36,7 @@ async function banao(){seed3=55;const L={};
  // jahan uski ungliyan lagin, wahan raakh reh jaati hai
  L.lagi=await bake([[-20,0],[-7,-7],[7,-7],[20,0],[2,16]].map(([x,y],i)=>[...Array(i==4?70:34)].map(()=>{const a=rnd()*6.28,q=Math.sqrt(rnd())*(i==4?15:7);return C(56+x*.75+Math.cos(a)*q,18+y*.9+Math.sin(a)*q*.9,rr(.7,1.9),rnd()>.4?'#dfe5e9':'#9aa4ac',`opacity="${rr(.4,.95).toFixed(2)}"`)}).join('')).join(''),[-20,-40,160,120],1.6);
  // Dadi
- const D=(inner,V)=>bake(inner,V,1.2).then(z=>rang2(z,raat((LX-DA.x)/DA.s,(LY-90-DA.y)/DA.s,760,.92))),H=HISSE.dadi();
+ const D=(inner,V)=>bake(inner,V,1.2).then(z=>rang2(z,raat((LX-DA.x)/DA.s,(LY-90-DA.y)/DA.s,760,1.55))),H=HISSE.dadi();
  L.dD=await D(bina(['dadi3','palla'],()=>dadiB({haath:'shawl'})),[-240,70,480,300]);
  L.dP=await D(H.peeche,[-240,-240,480,600]);const dS=(m,o)=>D(aankh(o,()=>(m==='band'?dadiBand():dadi3(m))+palla({c:BHURI,bd:'#7d2a1e',gd:'#E2BE82',w:93,t:-101,buti:butiS(BB,-150,160,-170,360,40)})),[-240,-240,480,600]);L.dS=[await dS('gum',{dx:-10,dy:4,khuli:1}),await dS('band',{dx:-10,dy:4,khuli:0}),await dS('band',{dx:-10,dy:4,khuli:1})];
  // nishaan

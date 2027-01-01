@@ -1,6 +1,6 @@
 // Scene 13: sirf andar aate hue. Aaj ka flat, adhoori lori, "Phir?", aur chaukhat par Dadi ke nishaan.
 const DU13={x:.02,d:-.085};
-kahani(13,{lead:1.4,tail:11.6,gaps:{1:.6,2:.7,3:.7,6:.9,7:.5,8:4.9,9:.5}},S=>{const A=S.at,E_=S.end;
+kahani(13,{lead:1.4,tail:11.6,gaps:{1:.6,2:.7,3:1.2,6:.9,7:.5,8:4.9,9:.5}},S=>{const A=S.at,E_=S.end;
  const p2=A(2)-.4,p2b=A(2,2)-.3,g3=A(3)-.35,g3b=A(3,2)-.35,g4=A(4)-.3,ruk=Math.ceil(E_(4)-.15)+.02,gh=ruk-1.35,chup_=ruk+.75,phir=A(5),l6=A(6)-.35,l7=A(7)-.45,sub=A(7,1)-.35,ung=A(7,2)-.3,l8=A(8)-.5,kaala=E_(8)+1.1,ant=kaala+3.05;
  const BJ=[600,838,1.0],du={lamp:.62,raakh:0,ghadi:[2,40],ghadiBand:ruk};
  const bada={pose:'palang',jagah:BJ,bhaap:false,ex:[[0,'normal'],[A(2,1),'sad'],[g4,'sad'],[phir+.12,'sad'],[phir+1.5,'half']],nazar:[[0,[-3,7,-1,0,3]],[A(2,1)+.4,[-6,3,-3,0,0]],[p2b+.1,[8,-4,4,2,-4]],[g4+.8,[2,8,1,0,5]],[chup_,[0,6,0,0,3]],[phir+.18,[0,-1,0,0,-2]],[phir+.9,[0,0,0,0,0]]],khul:[[0,1],[phir+.1,1],[phir+.2,1],[phir+.85,1],[phir+1.35,0,.5]],aansu:[[0,0],[g4+1.0,0],[g4+1.8,1,.8]]};
